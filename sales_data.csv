@@ -1,0 +1,1501 @@
+OrderID,Date,Product,Category,Region,Quantity,UnitPrice,Discount%,Sales,Revenue
+1092,2025-01-01,Backpack,Accessories,North,1,1876.6,10,1876.6,1688.94
+2303,2025-01-01,Bluetooth Speaker,Electronics,South,2,3521.01,0,7042.02,7042.02
+1736,2025-01-01,Bluetooth Speaker,Electronics,South,2,3657.04,5,7314.09,6948.39
+1201,2025-01-02,Study Table,Furniture,West,4,8180.84,10,32723.36,29451.02
+1053,2025-01-02,Running Shoes,Footwear,East,2,3124.86,5,6249.73,5937.24
+1482,2025-01-02,Bluetooth Speaker,Electronics,South,2,3401.27,0,6802.53,6802.53
+2266,2025-01-03,Study Table,Furniture,South,2,8345.87,15,16691.74,14187.98
+1291,2025-01-04,Office Chair,Furniture,North,1,6370.92,0,6370.92,6370.92
+1526,2025-01-04,Running Shoes,Footwear,North,1,3084.0,15,3084.0,2621.4
+2391,2025-01-04,Headphones,Electronics,East,2,2606.53,15,5213.07,4431.11
+2249,2025-01-04,Smartphone,Electronics,West,4,22408.84,0,89635.35,89635.35
+2143,2025-01-04,Study Table,Furniture,East,2,8387.52,0,16775.03,16775.03
+2092,2025-01-05,Office Chair,Furniture,West,1,6233.63,0,6233.63,6233.63
+1458,2025-01-05,Study Table,Furniture,East,1,8054.37,0,8054.37,8054.37
+1941,2025-01-06,Backpack,Accessories,South,1,1867.46,0,1867.46,1867.46
+2079,2025-01-06,Laptop,Electronics,East,1,55128.24,0,55128.24,55128.24
+1866,2025-01-06,Water Bottle,Accessories,West,6,469.55,10,2817.28,2535.55
+2247,2025-01-06,Water Bottle,Accessories,East,1,436.55,0,436.55,436.55
+1530,2025-01-07,Laptop,Electronics,East,1,55161.8,0,55161.8,55161.8
+2097,2025-01-07,Smartphone,Electronics,North,2,23044.12,15,46088.23,39175.0
+2127,2025-01-07,Office Chair,Furniture,West,3,6601.24,0,19803.71,19803.71
+1905,2025-01-07,Bluetooth Speaker,Electronics,West,3,3412.97,10,10238.91,9215.02
+2381,2025-01-08,Headphones,Electronics,South,1,2533.17,0,2533.17,2533.17
+1257,2025-01-08,Bookshelf,Furniture,East,2,4630.49,0,9260.99,9260.99
+1512,2025-01-08,Office Chair,Furniture,South,1,6784.15,15,6784.15,5766.53
+1519,2025-01-09,Study Table,Furniture,West,3,8042.65,10,24127.95,21715.16
+1543,2025-01-09,Office Chair,Furniture,West,3,6556.57,15,19669.72,16719.26
+1633,2025-01-09,Smartphone,Electronics,West,5,22944.75,0,114723.76,114723.76
+1531,2025-01-09,Backpack,Accessories,West,2,1856.37,15,3712.74,3155.83
+1258,2025-01-09,Headphones,Electronics,West,1,2441.34,0,2441.34,2441.34
+1347,2025-01-10,Study Table,Furniture,West,5,7772.52,0,38862.62,38862.62
+1825,2025-01-10,Water Bottle,Accessories,North,3,427.69,15,1283.06,1090.6
+1780,2025-01-11,Bookshelf,Furniture,East,3,4642.82,0,13928.47,13928.47
+1298,2025-01-11,Bookshelf,Furniture,West,3,4352.34,10,13057.03,11751.33
+1747,2025-01-11,Bookshelf,Furniture,South,1,4392.51,0,4392.51,4392.51
+1979,2025-01-12,Office Chair,Furniture,North,1,6203.04,10,6203.04,5582.74
+1490,2025-01-12,Study Table,Furniture,West,2,7970.4,15,15940.81,13549.69
+2268,2025-01-12,Wrist Watch,Accessories,North,1,5642.17,15,5642.17,4795.84
+2144,2025-01-12,Bluetooth Speaker,Electronics,North,2,3612.82,10,7225.64,6503.08
+1589,2025-01-12,Bookshelf,Furniture,North,1,4566.59,15,4566.59,3881.6
+2349,2025-01-13,Wrist Watch,Accessories,North,1,5275.57,10,5275.57,4748.01
+1081,2025-01-13,Headphones,Electronics,West,3,2559.14,0,7677.42,7677.42
+1806,2025-01-14,Water Bottle,Accessories,East,4,449.88,0,1799.53,1799.53
+1757,2025-01-14,Office Chair,Furniture,South,3,6286.04,0,18858.12,18858.12
+1344,2025-01-15,Bookshelf,Furniture,East,1,4693.87,15,4693.87,3989.79
+1088,2025-01-15,Smartphone,Electronics,North,2,22829.48,0,45658.97,45658.97
+1549,2025-01-16,Water Bottle,Accessories,West,2,439.8,5,879.6,835.62
+1131,2025-01-16,Office Chair,Furniture,North,1,6304.58,0,6304.58,6304.58
+1374,2025-01-16,Headphones,Electronics,West,1,2587.17,15,2587.17,2199.09
+1719,2025-01-16,Study Table,Furniture,East,1,7646.87,5,7646.87,7264.53
+1670,2025-01-16,Bookshelf,Furniture,South,3,4638.2,0,13914.6,13914.6
+1018,2025-01-17,Bookshelf,Furniture,North,2,4455.52,0,8911.05,8911.05
+1493,2025-01-17,Water Bottle,Accessories,North,1,446.37,0,446.37,446.37
+1042,2025-01-17,Bookshelf,Furniture,East,4,4306.89,0,17227.54,17227.54
+2072,2025-01-18,Water Bottle,Accessories,West,1,443.56,0,443.56,443.56
+1375,2025-01-18,Headphones,Electronics,East,1,2391.81,15,2391.81,2033.04
+2376,2025-01-19,Bookshelf,Furniture,South,1,4300.22,15,4300.22,3655.19
+1961,2025-01-19,Backpack,Accessories,West,4,1756.91,10,7027.64,6324.88
+2231,2025-01-19,Headphones,Electronics,East,2,2588.46,15,5176.91,4400.37
+2252,2025-01-19,Water Bottle,Accessories,West,3,433.61,0,1300.83,1300.83
+1311,2025-01-20,Laptop,Electronics,South,3,54278.06,0,162834.17,162834.17
+1778,2025-01-20,Running Shoes,Footwear,North,1,3324.66,0,3324.66,3324.66
+2362,2025-01-20,Water Bottle,Accessories,East,4,445.07,0,1780.29,1780.29
+2150,2025-01-20,Bluetooth Speaker,Electronics,South,1,3607.92,5,3607.92,3427.52
+1777,2025-01-20,Headphones,Electronics,West,1,2443.85,0,2443.85,2443.85
+1921,2025-01-21,Water Bottle,Accessories,South,1,467.35,5,467.35,443.98
+2182,2025-01-21,Office Chair,Furniture,East,3,6774.48,0,20323.43,20323.43
+1317,2025-01-21,Office Chair,Furniture,North,1,6634.95,5,6634.95,6303.2
+1910,2025-01-21,Running Shoes,Footwear,North,2,3129.32,0,6258.63,6258.63
+1969,2025-01-21,Water Bottle,Accessories,East,1,442.08,15,442.08,375.77
+2106,2025-01-22,Wrist Watch,Accessories,North,1,5655.91,5,5655.91,5373.11
+1445,2025-01-22,Study Table,Furniture,East,1,8364.25,0,8364.25,8364.25
+1942,2025-01-22,Laptop,Electronics,South,2,55399.95,5,110799.9,105259.9
+1496,2025-01-23,Running Shoes,Footwear,North,4,3180.47,10,12721.87,11449.68
+1205,2025-01-23,Bookshelf,Furniture,West,4,4610.12,15,18440.47,15674.4
+1073,2025-01-23,Laptop,Electronics,East,1,54084.56,0,54084.56,54084.56
+1993,2025-01-23,Bluetooth Speaker,Electronics,West,2,3510.44,0,7020.87,7020.87
+1675,2025-01-23,Laptop,Electronics,East,1,53595.03,5,53595.03,50915.28
+1290,2025-01-24,Office Chair,Furniture,South,2,6431.92,10,12863.84,11577.46
+1160,2025-01-24,Laptop,Electronics,North,1,55293.47,15,55293.47,46999.45
+1402,2025-01-24,Water Bottle,Accessories,North,2,462.2,0,924.39,924.39
+1243,2025-01-24,Laptop,Electronics,South,2,53924.01,5,107848.01,102455.61
+1424,2025-01-24,Laptop,Electronics,West,2,53003.7,0,106007.4,106007.4
+1419,2025-01-24,Running Shoes,Footwear,North,1,3056.37,10,3056.37,2750.73
+1743,2025-01-25,Running Shoes,Footwear,North,3,3180.23,5,9540.69,9063.66
+1416,2025-01-25,Laptop,Electronics,West,3,53797.46,10,161392.38,145253.14
+1836,2025-01-25,Bluetooth Speaker,Electronics,West,3,3365.53,5,10096.58,9591.75
+1126,2025-01-26,Study Table,Furniture,West,4,7903.28,0,31613.13,31613.13
+2230,2025-01-26,Headphones,Electronics,East,4,2412.06,15,9648.26,8201.02
+1108,2025-01-26,Backpack,Accessories,West,4,1754.86,0,7019.42,7019.42
+2126,2025-01-26,Bookshelf,Furniture,South,4,4374.33,15,17497.3,14872.7
+1779,2025-01-26,Bluetooth Speaker,Electronics,East,4,3491.33,0,13965.31,13965.31
+2275,2025-01-26,Headphones,Electronics,South,2,2382.25,15,4764.5,4049.82
+1252,2025-01-26,Bookshelf,Furniture,North,1,4384.61,0,4384.61,4384.61
+2103,2025-01-27,Water Bottle,Accessories,North,4,437.3,0,1749.2,1749.2
+1275,2025-01-27,Study Table,Furniture,South,1,8080.33,0,8080.33,8080.33
+1285,2025-01-27,Headphones,Electronics,South,2,2414.35,10,4828.7,4345.83
+1931,2025-01-28,Headphones,Electronics,South,1,2573.55,10,2573.55,2316.2
+1755,2025-01-28,Bookshelf,Furniture,East,3,4276.72,0,12830.15,12830.15
+1547,2025-01-28,Smartphone,Electronics,East,3,21861.59,0,65584.78,65584.78
+2176,2025-01-28,Formal Shoes,Footwear,South,1,4061.9,0,4061.9,4061.9
+2466,2025-01-29,Wrist Watch,Accessories,North,4,5577.72,10,22310.89,20079.8
+1497,2025-01-29,Headphones,Electronics,North,2,2500.97,0,5001.95,5001.95
+1538,2025-01-29,Water Bottle,Accessories,South,1,427.93,0,427.93,427.93
+2151,2025-01-29,Bookshelf,Furniture,West,2,4431.57,5,8863.14,8419.98
+1981,2025-01-29,Headphones,Electronics,West,3,2439.56,0,7318.69,7318.69
+1788,2025-01-30,Office Chair,Furniture,East,1,6196.5,0,6196.5,6196.5
+1057,2025-01-30,Backpack,Accessories,South,4,1724.42,0,6897.68,6897.68
+2109,2025-01-31,Bookshelf,Furniture,South,2,4565.06,15,9130.12,7760.6
+1619,2025-01-31,Wrist Watch,Accessories,North,1,5417.95,0,5417.95,5417.95
+1622,2025-01-31,Study Table,Furniture,North,3,8293.64,0,24880.91,24880.91
+1476,2025-02-01,Backpack,Accessories,North,4,1872.52,0,7490.08,7490.08
+1250,2025-02-01,Running Shoes,Footwear,West,2,3128.28,0,6256.56,6256.56
+1714,2025-02-01,Smartphone,Electronics,West,2,21515.51,0,43031.01,43031.01
+1118,2025-02-01,Office Chair,Furniture,South,1,6716.38,5,6716.38,6380.56
+1047,2025-02-01,Running Shoes,Footwear,North,2,3273.03,0,6546.06,6546.06
+1436,2025-02-01,Bluetooth Speaker,Electronics,East,1,3373.33,0,3373.33,3373.33
+2009,2025-02-02,Study Table,Furniture,South,1,7777.42,0,7777.42,7777.42
+1562,2025-02-02,Headphones,Electronics,East,1,2483.67,5,2483.67,2359.49
+1350,2025-02-02,Smartphone,Electronics,South,2,22740.71,5,45481.43,43207.36
+2384,2025-02-02,Office Chair,Furniture,West,1,6452.04,15,6452.04,5484.23
+1862,2025-02-02,Study Table,Furniture,North,1,8123.98,0,8123.98,8123.98
+1967,2025-02-02,Study Table,Furniture,North,2,7895.55,0,15791.1,15791.1
+1786,2025-02-03,Study Table,Furniture,North,1,8167.66,5,8167.66,7759.28
+1320,2025-02-03,Bookshelf,Furniture,West,1,4317.53,15,4317.53,3669.9
+1828,2025-02-03,Laptop,Electronics,West,2,53890.11,0,107780.22,107780.22
+2205,2025-02-03,Headphones,Electronics,West,1,2606.78,5,2606.78,2476.44
+2477,2025-02-03,Wrist Watch,Accessories,South,1,5640.86,0,5640.86,5640.86
+1707,2025-02-03,Office Chair,Furniture,North,1,6761.62,5,6761.62,6423.54
+1527,2025-02-04,Bluetooth Speaker,Electronics,West,1,3377.86,0,3377.86,3377.86
+2248,2025-02-04,Study Table,Furniture,East,4,7840.23,10,31360.91,28224.82
+1282,2025-02-05,Headphones,Electronics,South,1,2560.24,0,2560.24,2560.24
+1253,2025-02-05,Backpack,Accessories,North,1,1747.29,0,1747.29,1747.29
+1140,2025-02-05,Backpack,Accessories,West,1,1826.56,0,1826.56,1826.56
+2116,2025-02-05,Backpack,Accessories,East,1,1737.9,0,1737.9,1737.9
+1066,2025-02-05,Office Chair,Furniture,West,3,6415.19,0,19245.58,19245.58
+1484,2025-02-05,Formal Shoes,Footwear,North,1,3812.69,5,3812.69,3622.06
+1680,2025-02-05,Formal Shoes,Footwear,East,1,4146.41,0,4146.41,4146.41
+2379,2025-02-06,Laptop,Electronics,South,1,56295.03,5,56295.03,53480.28
+1041,2025-02-06,Bluetooth Speaker,Electronics,South,2,3545.89,0,7091.77,7091.77
+1510,2025-02-07,Office Chair,Furniture,North,1,6698.02,10,6698.02,6028.22
+1264,2025-02-07,Smartphone,Electronics,South,1,21608.65,0,21608.65,21608.65
+1692,2025-02-08,Wrist Watch,Accessories,North,4,5537.3,5,22149.21,21041.75
+1296,2025-02-09,Bookshelf,Furniture,West,1,4534.09,10,4534.09,4080.68
+1378,2025-02-09,Wrist Watch,Accessories,West,2,5300.73,0,10601.46,10601.46
+2148,2025-02-09,Bluetooth Speaker,Electronics,North,6,3438.64,5,20631.85,19600.26
+1544,2025-02-09,Study Table,Furniture,West,2,7729.96,0,15459.92,15459.92
+1114,2025-02-09,Bluetooth Speaker,Electronics,East,1,3425.0,0,3425.0,3425.0
+1302,2025-02-09,Backpack,Accessories,North,4,1823.98,10,7295.92,6566.33
+1329,2025-02-09,Study Table,Furniture,South,1,8275.54,0,8275.54,8275.54
+1368,2025-02-10,Running Shoes,Footwear,East,1,3232.79,0,3232.79,3232.79
+2062,2025-02-10,Headphones,Electronics,East,1,2460.91,0,2460.91,2460.91
+1397,2025-02-10,Study Table,Furniture,East,4,7757.04,10,31028.17,27925.35
+1487,2025-02-11,Water Bottle,Accessories,North,5,470.89,10,2354.43,2118.99
+1553,2025-02-12,Study Table,Furniture,North,5,7723.38,15,38616.88,32824.35
+1034,2025-02-13,Bluetooth Speaker,Electronics,North,3,3495.1,0,10485.29,10485.29
+1585,2025-02-13,Smartphone,Electronics,North,1,22728.9,15,22728.9,19319.57
+1763,2025-02-13,Water Bottle,Accessories,West,1,442.97,10,442.97,398.67
+1983,2025-02-13,Office Chair,Furniture,West,3,6466.98,5,19400.95,18430.9
+2220,2025-02-13,Backpack,Accessories,North,1,1837.31,15,1837.31,1561.71
+1681,2025-02-14,Backpack,Accessories,North,1,1792.21,0,1792.21,1792.21
+2188,2025-02-14,Bluetooth Speaker,Electronics,North,4,3458.77,15,13835.09,11759.83
+1873,2025-02-16,Wrist Watch,Accessories,East,3,5754.74,15,17264.23,14674.6
+1237,2025-02-16,Running Shoes,Footwear,South,2,3044.45,10,6088.91,5480.02
+1232,2025-02-16,Study Table,Furniture,North,1,7861.38,5,7861.38,7468.31
+1251,2025-02-16,Water Bottle,Accessories,South,3,437.04,15,1311.13,1114.46
+2215,2025-02-16,Bluetooth Speaker,Electronics,North,1,3500.23,0,3500.23,3500.23
+2218,2025-02-16,Study Table,Furniture,North,1,7859.26,15,7859.26,6680.37
+1023,2025-02-16,Laptop,Electronics,North,2,56986.07,0,113972.13,113972.13
+1917,2025-02-17,Bookshelf,Furniture,East,1,4374.54,0,4374.54,4374.54
+1708,2025-02-17,Bookshelf,Furniture,South,1,4330.14,5,4330.14,4113.63
+1689,2025-02-17,Laptop,Electronics,West,2,57317.01,10,114634.02,103170.62
+1195,2025-02-17,Office Chair,Furniture,West,2,6819.97,0,13639.93,13639.93
+1102,2025-02-17,Office Chair,Furniture,North,4,6612.32,0,26449.27,26449.27
+1537,2025-02-17,Running Shoes,Footwear,West,2,3161.36,10,6322.73,5690.46
+1051,2025-02-17,Office Chair,Furniture,West,4,6283.1,5,25132.41,23875.79
+2145,2025-02-18,Laptop,Electronics,North,1,54782.03,0,54782.03,54782.03
+1244,2025-02-19,Office Chair,Furniture,West,3,6751.72,0,20255.16,20255.16
+2341,2025-02-19,Backpack,Accessories,East,1,1824.74,5,1824.74,1733.5
+1045,2025-02-19,Water Bottle,Accessories,West,1,446.9,5,446.9,424.55
+2280,2025-02-19,Formal Shoes,Footwear,West,2,3924.16,15,7848.31,6671.06
+2347,2025-02-20,Backpack,Accessories,East,1,1728.7,5,1728.7,1642.26
+1267,2025-02-20,Bluetooth Speaker,Electronics,North,1,3365.04,15,3365.04,2860.28
+1950,2025-02-21,Study Table,Furniture,East,3,8095.61,0,24286.84,24286.84
+1158,2025-02-21,Office Chair,Furniture,North,1,6367.56,0,6367.56,6367.56
+1208,2025-02-21,Formal Shoes,Footwear,South,4,3839.88,5,15359.54,14591.56
+1649,2025-02-21,Headphones,Electronics,West,1,2563.11,10,2563.11,2306.8
+1745,2025-02-21,Formal Shoes,Footwear,North,1,4115.49,10,4115.49,3703.94
+2360,2025-02-22,Laptop,Electronics,East,4,52651.06,10,210604.23,189543.81
+1827,2025-02-22,Running Shoes,Footwear,North,1,3201.07,0,3201.07,3201.07
+1557,2025-02-22,Laptop,Electronics,South,1,52742.9,10,52742.9,47468.61
+1138,2025-02-22,Bluetooth Speaker,Electronics,South,4,3595.37,15,14381.47,12224.25
+1872,2025-02-22,Running Shoes,Footwear,South,2,3171.95,10,6343.9,5709.51
+1704,2025-02-22,Headphones,Electronics,North,3,2405.36,0,7216.09,7216.09
+2069,2025-02-23,Study Table,Furniture,West,2,8094.48,0,16188.96,16188.96
+1687,2025-02-23,Office Chair,Furniture,West,2,6519.38,0,13038.76,13038.76
+2403,2025-02-23,Bluetooth Speaker,Electronics,North,3,3343.36,10,10030.08,9027.07
+1928,2025-02-23,Office Chair,Furniture,West,1,6524.54,15,6524.54,5545.86
+2276,2025-02-24,Running Shoes,Footwear,West,1,3057.22,5,3057.22,2904.36
+1224,2025-02-24,Office Chair,Furniture,East,1,6422.89,0,6422.89,6422.89
+2383,2025-02-24,Smartphone,Electronics,North,4,21993.72,10,87974.86,79177.37
+1842,2025-02-24,Formal Shoes,Footwear,East,2,3879.46,0,7758.92,7758.92
+2134,2025-02-24,Water Bottle,Accessories,West,4,453.45,15,1813.78,1541.71
+2371,2025-02-24,Water Bottle,Accessories,South,1,458.5,5,458.5,435.57
+1775,2025-02-24,Wrist Watch,Accessories,East,2,5653.75,0,11307.5,11307.5
+1881,2025-02-24,Study Table,Furniture,South,3,8088.68,0,24266.04,24266.04
+1579,2025-02-25,Office Chair,Furniture,North,1,6602.44,0,6602.44,6602.44
+1883,2025-02-25,Running Shoes,Footwear,South,1,3054.88,15,3054.88,2596.65
+2239,2025-02-25,Wrist Watch,Accessories,South,2,5626.35,15,11252.7,9564.8
+2178,2025-02-25,Laptop,Electronics,West,3,53858.73,15,161576.18,137339.75
+1846,2025-02-26,Wrist Watch,Accessories,South,7,5592.96,0,39150.73,39150.73
+1348,2025-02-26,Study Table,Furniture,South,2,7790.11,0,15580.22,15580.22
+2407,2025-02-26,Bookshelf,Furniture,West,3,4377.5,0,13132.51,13132.51
+2122,2025-02-26,Smartphone,Electronics,South,1,22051.04,0,22051.04,22051.04
+1730,2025-02-26,Backpack,Accessories,East,4,1864.92,0,7459.68,7459.68
+2352,2025-02-26,Bluetooth Speaker,Electronics,West,1,3389.49,0,3389.49,3389.49
+2169,2025-02-27,Bluetooth Speaker,Electronics,North,4,3344.09,10,13376.35,12038.72
+1774,2025-02-27,Running Shoes,Footwear,South,1,3087.89,10,3087.89,2779.1
+2284,2025-02-27,Bookshelf,Furniture,East,1,4490.39,0,4490.39,4490.39
+2292,2025-02-28,Wrist Watch,Accessories,South,1,5552.84,0,5552.84,5552.84
+1597,2025-02-28,Study Table,Furniture,East,4,8136.56,5,32546.24,30918.93
+1946,2025-02-28,Headphones,Electronics,South,2,2542.74,10,5085.49,4576.94
+1571,2025-02-28,Wrist Watch,Accessories,North,4,5334.89,10,21339.56,19205.6
+1278,2025-02-28,Study Table,Furniture,South,2,8059.28,5,16118.56,15312.63
+1602,2025-03-01,Headphones,Electronics,West,2,2468.33,0,4936.65,4936.65
+1851,2025-03-01,Smartphone,Electronics,South,5,22772.74,0,113863.7,113863.7
+1196,2025-03-02,Water Bottle,Accessories,East,5,464.95,5,2324.73,2208.49
+1814,2025-03-02,Formal Shoes,Footwear,South,1,3821.47,15,3821.47,3248.25
+2152,2025-03-03,Office Chair,Furniture,South,2,6660.99,10,13321.98,11989.78
+1642,2025-03-03,Running Shoes,Footwear,South,5,3262.09,5,16310.45,15494.93
+1059,2025-03-03,Wrist Watch,Accessories,South,6,5360.42,10,32162.51,28946.26
+1768,2025-03-03,Formal Shoes,Footwear,North,2,3869.15,0,7738.3,7738.3
+1039,2025-03-03,Office Chair,Furniture,South,1,6321.05,0,6321.05,6321.05
+1667,2025-03-03,Laptop,Electronics,South,6,56143.45,15,336860.72,286331.61
+1193,2025-03-04,Laptop,Electronics,North,3,57602.31,10,172806.92,155526.23
+2459,2025-03-04,Laptop,Electronics,North,3,54475.09,5,163425.28,155254.02
+2366,2025-03-04,Wrist Watch,Accessories,East,5,5519.42,0,27597.09,27597.09
+2237,2025-03-04,Bluetooth Speaker,Electronics,West,3,3625.79,0,10877.38,10877.38
+2219,2025-03-05,Smartphone,Electronics,East,6,21151.16,5,126906.98,120561.63
+1178,2025-03-05,Formal Shoes,Footwear,West,5,4075.47,15,20377.36,17320.76
+1833,2025-03-05,Bookshelf,Furniture,West,4,4595.0,0,18380.0,18380.0
+1837,2025-03-05,Backpack,Accessories,North,1,1755.49,15,1755.49,1492.17
+1365,2025-03-05,Bookshelf,Furniture,West,1,4471.63,5,4471.63,4248.05
+1392,2025-03-06,Bookshelf,Furniture,West,1,4564.05,5,4564.05,4335.85
+1265,2025-03-06,Study Table,Furniture,East,2,8099.45,10,16198.91,14579.02
+1398,2025-03-06,Water Bottle,Accessories,South,5,441.13,10,2205.64,1985.08
+2110,2025-03-06,Formal Shoes,Footwear,East,3,3893.07,10,11679.21,10511.29
+2302,2025-03-07,Study Table,Furniture,South,7,7649.93,10,53549.5,48194.55
+1422,2025-03-07,Smartphone,Electronics,East,3,21766.59,0,65299.76,65299.76
+1035,2025-03-07,Water Bottle,Accessories,North,2,448.89,10,897.78,808.0
+1887,2025-03-07,Smartphone,Electronics,East,1,21752.29,10,21752.29,19577.06
+1822,2025-03-08,Wrist Watch,Accessories,West,2,5463.54,5,10927.08,10380.73
+1394,2025-03-08,Running Shoes,Footwear,South,2,3200.92,0,6401.83,6401.83
+2242,2025-03-08,Wrist Watch,Accessories,West,2,5534.45,10,11068.9,9962.01
+1705,2025-03-08,Office Chair,Furniture,South,1,6710.39,0,6710.39,6710.39
+2123,2025-03-08,Headphones,Electronics,South,2,2593.37,0,5186.75,5186.75
+1409,2025-03-08,Bookshelf,Furniture,East,1,4506.74,0,4506.74,4506.74
+1556,2025-03-09,Smartphone,Electronics,West,2,21312.26,5,42624.52,40493.29
+2198,2025-03-09,Headphones,Electronics,East,2,2381.55,10,4763.1,4286.79
+1857,2025-03-09,Bluetooth Speaker,Electronics,South,3,3579.24,0,10737.73,10737.73
+1890,2025-03-10,Headphones,Electronics,East,1,2478.19,15,2478.19,2106.46
+1109,2025-03-10,Formal Shoes,Footwear,East,1,4067.03,10,4067.03,3660.33
+1418,2025-03-10,Study Table,Furniture,East,4,8182.01,5,32728.03,31091.63
+1358,2025-03-10,Laptop,Electronics,North,1,54187.64,0,54187.64,54187.64
+1460,2025-03-10,Backpack,Accessories,South,3,1794.24,0,5382.73,5382.73
+1069,2025-03-10,Study Table,Furniture,North,8,7692.34,0,61538.74,61538.74
+1645,2025-03-10,Water Bottle,Accessories,South,1,472.18,0,472.18,472.18
+1963,2025-03-10,Formal Shoes,Footwear,West,3,4000.45,0,12001.35,12001.35
+2309,2025-03-10,Laptop,Electronics,North,1,52644.6,0,52644.6,52644.6
+2201,2025-03-10,Backpack,Accessories,East,3,1862.3,5,5586.91,5307.56
+1980,2025-03-10,Water Bottle,Accessories,North,3,450.57,10,1351.71,1216.54
+2074,2025-03-11,Bluetooth Speaker,Electronics,West,4,3513.75,10,14055.0,12649.5
+2411,2025-03-11,Formal Shoes,Footwear,East,5,4087.93,15,20439.64,17373.69
+1485,2025-03-11,Water Bottle,Accessories,West,4,471.52,15,1886.1,1603.18
+1939,2025-03-11,Bluetooth Speaker,Electronics,East,4,3461.85,10,13847.39,12462.65
+2160,2025-03-11,Formal Shoes,Footwear,West,3,4023.72,5,12071.16,11467.6
+1360,2025-03-11,Smartphone,Electronics,South,7,22475.3,5,157327.09,149460.74
+2497,2025-03-12,Backpack,Accessories,West,4,1760.66,5,7042.62,6690.49
+1448,2025-03-12,Smartphone,Electronics,North,5,22254.49,10,111272.45,100145.21
+2428,2025-03-12,Bluetooth Speaker,Electronics,West,1,3466.88,0,3466.88,3466.88
+2311,2025-03-12,Water Bottle,Accessories,West,3,463.77,5,1391.3,1321.73
+2192,2025-03-12,Study Table,Furniture,North,2,8150.83,10,16301.65,14671.49
+2004,2025-03-12,Water Bottle,Accessories,West,4,432.86,0,1731.44,1731.44
+1852,2025-03-12,Water Bottle,Accessories,East,4,456.62,0,1826.5,1826.5
+1524,2025-03-13,Bluetooth Speaker,Electronics,South,1,3516.29,0,3516.29,3516.29
+2307,2025-03-13,Office Chair,Furniture,West,2,6536.02,0,13072.05,13072.05
+1561,2025-03-13,Study Table,Furniture,North,3,7840.91,5,23522.72,22346.58
+1411,2025-03-14,Smartphone,Electronics,West,5,21011.33,5,105056.66,99803.83
+2273,2025-03-14,Bluetooth Speaker,Electronics,North,7,3606.4,10,25244.81,22720.33
+1423,2025-03-15,Office Chair,Furniture,South,5,6566.6,5,32833.0,31191.35
+1209,2025-03-15,Running Shoes,Footwear,South,2,3318.7,0,6637.4,6637.4
+1818,2025-03-15,Bookshelf,Furniture,South,2,4663.08,0,9326.15,9326.15
+2476,2025-03-15,Office Chair,Furniture,East,6,6372.1,10,38232.6,34409.34
+2008,2025-03-16,Formal Shoes,Footwear,South,3,4170.34,5,12511.03,11885.48
+2333,2025-03-16,Wrist Watch,Accessories,West,5,5738.67,0,28693.34,28693.34
+1345,2025-03-16,Headphones,Electronics,North,5,2384.58,5,11922.88,11326.74
+1217,2025-03-16,Office Chair,Furniture,North,3,6520.26,10,19560.77,17604.69
+2050,2025-03-16,Bluetooth Speaker,Electronics,North,4,3377.34,0,13509.37,13509.37
+1898,2025-03-16,Laptop,Electronics,East,3,55936.4,0,167809.19,167809.19
+2095,2025-03-16,Laptop,Electronics,South,5,53715.77,5,268578.85,255149.91
+1103,2025-03-17,Laptop,Electronics,South,5,52504.18,5,262520.88,249394.84
+2453,2025-03-17,Bookshelf,Furniture,North,6,4402.97,0,26417.83,26417.83
+2297,2025-03-17,Water Bottle,Accessories,East,4,434.21,10,1736.86,1563.17
+1433,2025-03-17,Water Bottle,Accessories,South,3,438.4,10,1315.2,1183.68
+1989,2025-03-18,Wrist Watch,Accessories,South,4,5277.96,5,21111.86,20056.27
+1202,2025-03-18,Formal Shoes,Footwear,East,3,4015.43,0,12046.3,12046.3
+2187,2025-03-19,Bookshelf,Furniture,North,2,4678.73,15,9357.46,7953.84
+1165,2025-03-19,Headphones,Electronics,South,1,2577.79,0,2577.79,2577.79
+2155,2025-03-20,Laptop,Electronics,West,4,55954.99,5,223819.98,212628.98
+1472,2025-03-20,Formal Shoes,Footwear,East,6,4099.09,10,24594.56,22135.1
+2308,2025-03-20,Study Table,Furniture,North,3,8397.96,15,25193.89,21414.81
+1055,2025-03-21,Office Chair,Furniture,South,3,6367.86,0,19103.58,19103.58
+1696,2025-03-21,Smartphone,Electronics,East,3,21261.62,5,63784.87,60595.63
+2034,2025-03-21,Smartphone,Electronics,West,2,21163.73,0,42327.47,42327.47
+1663,2025-03-21,Backpack,Accessories,South,3,1768.82,10,5306.45,4775.81
+1699,2025-03-22,Water Bottle,Accessories,South,3,441.19,15,1323.57,1125.03
+1976,2025-03-22,Bookshelf,Furniture,North,2,4545.91,0,9091.82,9091.82
+2404,2025-03-22,Laptop,Electronics,South,1,54917.84,0,54917.84,54917.84
+2390,2025-03-22,Laptop,Electronics,South,4,57087.95,0,228351.79,228351.79
+1284,2025-03-22,Bookshelf,Furniture,South,6,4415.24,0,26491.42,26491.42
+2101,2025-03-23,Water Bottle,Accessories,South,1,460.27,15,460.27,391.23
+1844,2025-03-24,Laptop,Electronics,West,6,55264.76,0,331588.58,331588.58
+1031,2025-03-24,Backpack,Accessories,South,1,1881.63,10,1881.63,1693.47
+2355,2025-03-24,Smartphone,Electronics,West,3,21510.03,0,64530.1,64530.1
+1074,2025-03-24,Bluetooth Speaker,Electronics,West,1,3479.64,15,3479.64,2957.69
+2007,2025-03-24,Running Shoes,Footwear,South,3,3348.66,0,10045.99,10045.99
+1340,2025-03-24,Study Table,Furniture,North,1,7959.46,10,7959.46,7163.51
+2233,2025-03-24,Water Bottle,Accessories,North,1,440.3,15,440.3,374.25
+1911,2025-03-24,Wrist Watch,Accessories,East,4,5690.31,0,22761.23,22761.23
+1186,2025-03-24,Bookshelf,Furniture,East,5,4460.24,5,22301.2,21186.14
+1899,2025-03-24,Study Table,Furniture,South,5,8146.71,0,40733.56,40733.56
+1945,2025-03-24,Headphones,Electronics,North,1,2430.2,0,2430.2,2430.2
+2455,2025-03-24,Office Chair,Furniture,North,5,6251.0,0,31254.98,31254.98
+1135,2025-03-25,Study Table,Furniture,East,9,7686.48,0,69178.31,69178.31
+1746,2025-03-25,Formal Shoes,Footwear,East,5,3829.48,0,19147.42,19147.42
+1016,2025-03-25,Formal Shoes,Footwear,North,1,3951.78,15,3951.78,3359.01
+1668,2025-03-25,Formal Shoes,Footwear,East,1,4181.21,10,4181.21,3763.09
+1618,2025-03-26,Wrist Watch,Accessories,North,3,5301.58,0,15904.74,15904.74
+1477,2025-03-26,Bookshelf,Furniture,South,3,4659.52,5,13978.56,13279.63
+1234,2025-03-26,Study Table,Furniture,East,1,8331.24,5,8331.24,7914.68
+1880,2025-03-26,Formal Shoes,Footwear,West,7,3856.18,15,26993.26,22944.27
+2324,2025-03-27,Laptop,Electronics,East,4,56072.78,10,224291.13,201862.02
+2337,2025-03-27,Formal Shoes,Footwear,West,4,3959.5,0,15837.99,15837.99
+1669,2025-03-27,Bookshelf,Furniture,South,2,4332.12,0,8664.24,8664.24
+1740,2025-03-27,Water Bottle,Accessories,East,3,467.34,0,1402.02,1402.02
+1986,2025-03-27,Bluetooth Speaker,Electronics,South,1,3564.96,5,3564.96,3386.71
+1821,2025-03-28,Wrist Watch,Accessories,South,1,5645.47,5,5645.47,5363.2
+1611,2025-03-28,Formal Shoes,Footwear,South,4,4026.26,5,16105.04,15299.79
+1101,2025-03-28,Water Bottle,Accessories,East,6,431.32,10,2587.89,2329.1
+1709,2025-03-28,Wrist Watch,Accessories,West,5,5463.24,15,27316.18,23218.75
+2388,2025-03-28,Bluetooth Speaker,Electronics,West,4,3454.47,0,13817.9,13817.9
+1984,2025-03-29,Office Chair,Furniture,North,6,6714.74,10,40288.42,36259.58
+2274,2025-03-29,Smartphone,Electronics,West,5,21585.03,0,107925.15,107925.15
+1400,2025-03-29,Water Bottle,Accessories,East,3,455.6,10,1366.8,1230.12
+1218,2025-03-29,Headphones,Electronics,North,3,2394.74,5,7184.23,6825.02
+2291,2025-03-30,Water Bottle,Accessories,West,3,457.63,15,1372.9,1166.97
+1723,2025-03-30,Headphones,Electronics,East,6,2434.14,0,14604.83,14604.83
+1463,2025-03-31,Wrist Watch,Accessories,West,2,5695.88,5,11391.76,10822.17
+1256,2025-03-31,Smartphone,Electronics,North,4,22354.33,0,89417.31,89417.31
+1726,2025-03-31,Formal Shoes,Footwear,North,2,3815.19,0,7630.37,7630.37
+2331,2025-03-31,Study Table,Furniture,West,3,8226.02,0,24678.07,24678.07
+1729,2025-04-01,Bookshelf,Furniture,North,2,4301.8,0,8603.6,8603.6
+1306,2025-04-01,Water Bottle,Accessories,West,6,449.74,10,2698.41,2428.57
+1679,2025-04-02,Office Chair,Furniture,West,2,6697.82,0,13395.64,13395.64
+2277,2025-04-02,Bluetooth Speaker,Electronics,West,3,3533.64,10,10600.93,9540.84
+2223,2025-04-02,Bluetooth Speaker,Electronics,East,4,3342.96,0,13371.83,13371.83
+2357,2025-04-02,Formal Shoes,Footwear,West,5,3827.76,0,19138.8,19138.8
+1532,2025-04-02,Smartphone,Electronics,North,5,22919.71,10,114598.54,103138.69
+2002,2025-04-02,Bookshelf,Furniture,East,1,4526.59,5,4526.59,4300.26
+2358,2025-04-02,Water Bottle,Accessories,West,3,449.64,0,1348.93,1348.93
+2332,2025-04-03,Backpack,Accessories,South,2,1865.16,0,3730.33,3730.33
+1859,2025-04-03,Wrist Watch,Accessories,South,3,5433.86,0,16301.59,16301.59
+2136,2025-04-03,Backpack,Accessories,North,3,1782.28,0,5346.84,5346.84
+1280,2025-04-03,Study Table,Furniture,East,5,8162.16,0,40810.8,40810.8
+1737,2025-04-04,Wrist Watch,Accessories,North,2,5400.02,10,10800.04,9720.04
+2031,2025-04-04,Bluetooth Speaker,Electronics,West,2,3564.09,0,7128.18,7128.18
+1049,2025-04-04,Study Table,Furniture,West,6,7970.1,0,47820.61,47820.61
+1504,2025-04-05,Backpack,Accessories,East,2,1795.23,0,3590.47,3590.47
+1760,2025-04-05,Bookshelf,Furniture,North,4,4673.47,0,18693.89,18693.89
+2195,2025-04-05,Bookshelf,Furniture,South,1,4652.79,0,4652.79,4652.79
+1465,2025-04-05,Headphones,Electronics,South,3,2494.36,0,7483.09,7483.09
+2118,2025-04-05,Laptop,Electronics,North,4,55658.54,0,222634.16,222634.16
+2202,2025-04-05,Running Shoes,Footwear,North,4,3197.26,0,12789.05,12789.05
+2091,2025-04-06,Smartphone,Electronics,West,3,21520.65,0,64561.96,64561.96
+2181,2025-04-06,Office Chair,Furniture,South,2,6500.42,5,13000.85,12350.81
+2044,2025-04-06,Backpack,Accessories,West,6,1757.31,0,10543.88,10543.88
+1462,2025-04-06,Laptop,Electronics,North,1,56301.4,0,56301.4,56301.4
+1909,2025-04-06,Headphones,Electronics,West,5,2558.77,0,12793.85,12793.85
+1551,2025-04-06,Water Bottle,Accessories,South,5,453.86,5,2269.32,2155.85
+2258,2025-04-06,Wrist Watch,Accessories,East,1,5289.26,0,5289.26,5289.26
+1380,2025-04-06,Formal Shoes,Footwear,South,3,4007.1,10,12021.29,10819.16
+1604,2025-04-06,Formal Shoes,Footwear,North,7,4054.2,15,28379.4,24122.49
+2480,2025-04-06,Running Shoes,Footwear,South,3,3132.63,5,9397.88,8927.99
+2083,2025-04-07,Running Shoes,Footwear,West,3,3322.29,5,9966.88,9468.54
+2088,2025-04-07,Smartphone,Electronics,South,1,21301.3,0,21301.3,21301.3
+2090,2025-04-07,Bookshelf,Furniture,South,2,4283.73,0,8567.46,8567.46
+1997,2025-04-07,Laptop,Electronics,South,1,56150.32,0,56150.32,56150.32
+1784,2025-04-07,Formal Shoes,Footwear,West,4,3884.56,5,15538.22,14761.31
+1804,2025-04-07,Headphones,Electronics,South,4,2504.32,0,10017.29,10017.29
+2499,2025-04-07,Backpack,Accessories,South,5,1820.42,10,9102.09,8191.88
+2443,2025-04-07,Formal Shoes,Footwear,North,3,3834.92,5,11504.77,10929.53
+2114,2025-04-08,Wrist Watch,Accessories,East,3,5327.64,0,15982.93,15982.93
+2120,2025-04-08,Backpack,Accessories,North,1,1832.98,10,1832.98,1649.68
+2212,2025-04-08,Study Table,Furniture,East,2,7951.64,0,15903.29,15903.29
+1434,2025-04-08,Laptop,Electronics,North,4,54675.71,5,218702.85,207767.71
+1413,2025-04-08,Headphones,Electronics,West,4,2499.57,10,9998.27,8998.44
+2373,2025-04-09,Laptop,Electronics,North,2,56208.56,10,112417.13,101175.42
+1769,2025-04-09,Headphones,Electronics,West,2,2385.67,0,4771.34,4771.34
+2397,2025-04-09,Smartphone,Electronics,East,3,23070.53,0,69211.58,69211.58
+1048,2025-04-09,Office Chair,Furniture,West,1,6523.59,0,6523.59,6523.59
+2203,2025-04-09,Office Chair,Furniture,East,6,6195.95,0,37175.7,37175.7
+1157,2025-04-09,Office Chair,Furniture,East,2,6655.09,0,13310.19,13310.19
+2244,2025-04-10,Laptop,Electronics,South,5,52900.14,5,264500.7,251275.67
+2013,2025-04-10,Laptop,Electronics,North,3,56561.78,10,169685.33,152716.8
+2469,2025-04-10,Formal Shoes,Footwear,South,2,3927.1,10,7854.21,7068.79
+1137,2025-04-12,Smartphone,Electronics,North,3,22202.62,15,66607.85,56616.67
+1892,2025-04-13,Office Chair,Furniture,East,2,6580.71,0,13161.42,13161.42
+2032,2025-04-13,Office Chair,Furniture,North,4,6653.03,0,26612.12,26612.12
+2408,2025-04-13,Running Shoes,Footwear,West,3,3325.24,0,9975.71,9975.71
+1715,2025-04-13,Water Bottle,Accessories,North,3,467.31,10,1401.93,1261.74
+1233,2025-04-13,Headphones,Electronics,East,1,2571.63,0,2571.63,2571.63
+1817,2025-04-13,Bookshelf,Furniture,West,1,4459.14,10,4459.14,4013.23
+1337,2025-04-13,Wrist Watch,Accessories,South,7,5301.12,0,37107.83,37107.83
+2262,2025-04-14,Smartphone,Electronics,West,1,21876.3,0,21876.3,21876.3
+1988,2025-04-14,Backpack,Accessories,West,7,1864.73,10,13053.09,11747.78
+2225,2025-04-14,Laptop,Electronics,South,2,55674.08,0,111348.16,111348.16
+1447,2025-04-14,Backpack,Accessories,East,2,1758.8,10,3517.61,3165.85
+1770,2025-04-14,Water Bottle,Accessories,East,2,434.15,10,868.31,781.48
+1071,2025-04-15,Water Bottle,Accessories,West,1,456.04,0,456.04,456.04
+2172,2025-04-15,Backpack,Accessories,West,3,1804.19,0,5412.56,5412.56
+2272,2025-04-16,Backpack,Accessories,East,3,1773.06,0,5319.17,5319.17
+1494,2025-04-16,Smartphone,Electronics,West,5,21121.97,0,105609.86,105609.86
+2265,2025-04-16,Bluetooth Speaker,Electronics,South,4,3337.79,5,13351.17,12683.61
+1595,2025-04-16,Study Table,Furniture,South,1,8201.86,0,8201.86,8201.86
+1653,2025-04-16,Backpack,Accessories,West,3,1819.25,0,5457.74,5457.74
+2393,2025-04-16,Headphones,Electronics,West,2,2534.96,10,5069.91,4562.92
+1752,2025-04-16,Office Chair,Furniture,East,4,6441.03,10,25764.13,23187.72
+1838,2025-04-16,Bluetooth Speaker,Electronics,East,5,3565.01,0,17825.05,17825.05
+2245,2025-04-17,Wrist Watch,Accessories,South,3,5774.44,5,17323.33,16457.16
+2067,2025-04-18,Headphones,Electronics,South,3,2474.26,0,7422.78,7422.78
+1099,2025-04-18,Running Shoes,Footwear,East,2,3291.44,10,6582.89,5924.6
+2335,2025-04-18,Wrist Watch,Accessories,South,3,5628.9,0,16886.7,16886.7
+2046,2025-04-18,Running Shoes,Footwear,East,2,3264.23,0,6528.46,6528.46
+1832,2025-04-19,Bluetooth Speaker,Electronics,North,6,3332.67,10,19996.02,17996.42
+1944,2025-04-19,Running Shoes,Footwear,North,6,3329.8,10,19978.81,17980.93
+1052,2025-04-20,Running Shoes,Footwear,West,4,3328.78,0,13315.13,13315.13
+1640,2025-04-20,Formal Shoes,Footwear,North,4,3831.18,10,15324.7,13792.23
+1700,2025-04-21,Bookshelf,Furniture,North,4,4341.75,15,17366.98,14761.93
+2473,2025-04-21,Bluetooth Speaker,Electronics,West,7,3635.73,15,25450.12,21632.6
+2131,2025-04-21,Backpack,Accessories,North,2,1727.48,15,3454.96,2936.72
+2410,2025-04-21,Wrist Watch,Accessories,East,1,5475.24,5,5475.24,5201.48
+1799,2025-04-22,Formal Shoes,Footwear,West,3,3920.86,10,11762.57,10586.31
+2093,2025-04-22,Bookshelf,Furniture,East,5,4464.11,5,22320.55,21204.52
+2359,2025-04-22,Wrist Watch,Accessories,East,5,5578.84,5,27894.18,26499.47
+2296,2025-04-22,Headphones,Electronics,South,2,2596.82,15,5193.63,4414.59
+1722,2025-04-23,Wrist Watch,Accessories,East,4,5690.58,5,22762.31,21624.19
+1107,2025-04-23,Headphones,Electronics,West,5,2576.03,15,12880.14,10948.12
+2348,2025-04-23,Bluetooth Speaker,Electronics,South,2,3424.15,0,6848.31,6848.31
+1954,2025-04-24,Bluetooth Speaker,Electronics,East,1,3583.94,5,3583.94,3404.74
+1812,2025-04-24,Bookshelf,Furniture,West,7,4375.5,0,30628.48,30628.48
+1582,2025-04-24,Backpack,Accessories,North,1,1844.43,10,1844.43,1659.99
+1794,2025-04-24,Water Bottle,Accessories,East,4,437.63,0,1750.52,1750.52
+1084,2025-04-24,Office Chair,Furniture,East,3,6705.78,5,20117.34,19111.47
+2482,2025-04-25,Laptop,Electronics,East,1,56601.71,0,56601.71,56601.71
+1277,2025-04-25,Smartphone,Electronics,East,4,21670.25,10,86681.0,78012.9
+1734,2025-04-25,Water Bottle,Accessories,West,2,454.0,0,908.01,908.01
+1677,2025-04-25,Bookshelf,Furniture,East,3,4386.72,15,13160.16,11186.14
+1797,2025-04-25,Study Table,Furniture,East,4,8086.68,0,32346.7,32346.7
+1001,2025-04-25,Headphones,Electronics,South,1,2559.12,15,2559.12,2175.25
+1762,2025-04-26,Study Table,Furniture,South,1,8051.4,0,8051.4,8051.4
+1236,2025-04-26,Water Bottle,Accessories,East,4,460.09,5,1840.36,1748.34
+1826,2025-04-26,Bluetooth Speaker,Electronics,North,2,3631.94,0,7263.89,7263.89
+2438,2025-04-26,Bookshelf,Furniture,West,3,4433.72,0,13301.16,13301.16
+1906,2025-04-26,Water Bottle,Accessories,East,3,459.21,15,1377.62,1170.98
+1782,2025-04-27,Headphones,Electronics,West,4,2450.12,15,9800.48,8330.41
+1214,2025-04-27,Bluetooth Speaker,Electronics,South,1,3356.63,0,3356.63,3356.63
+1550,2025-04-27,Bookshelf,Furniture,West,2,4523.87,5,9047.73,8595.34
+1987,2025-04-28,Running Shoes,Footwear,South,1,3163.35,0,3163.35,3163.35
+2033,2025-04-28,Office Chair,Furniture,East,1,6717.71,10,6717.71,6045.94
+1643,2025-04-28,Running Shoes,Footwear,South,1,3068.59,0,3068.59,3068.59
+2179,2025-04-29,Running Shoes,Footwear,South,5,3202.73,15,16013.66,13611.61
+2200,2025-04-29,Water Bottle,Accessories,West,1,428.67,0,428.67,428.67
+1695,2025-04-30,Smartphone,Electronics,South,3,22975.82,0,68927.46,68927.46
+1685,2025-04-30,Backpack,Accessories,South,4,1772.36,15,7089.43,6026.02
+1334,2025-04-30,Backpack,Accessories,North,2,1753.05,5,3506.1,3330.79
+1003,2025-04-30,Backpack,Accessories,North,3,1818.36,10,5455.09,4909.58
+2049,2025-05-01,Backpack,Accessories,North,1,1787.8,5,1787.8,1698.41
+1343,2025-05-01,Running Shoes,Footwear,North,5,3358.25,0,16791.24,16791.24
+2405,2025-05-01,Bluetooth Speaker,Electronics,East,1,3480.69,10,3480.69,3132.62
+1304,2025-05-01,Smartphone,Electronics,North,2,21222.18,0,42444.35,42444.35
+2066,2025-05-01,Water Bottle,Accessories,South,1,438.82,15,438.82,373.0
+1388,2025-05-02,Formal Shoes,Footwear,East,2,3810.51,10,7621.03,6858.93
+1693,2025-05-02,Study Table,Furniture,West,1,7808.79,0,7808.79,7808.79
+1499,2025-05-02,Study Table,Furniture,North,2,8301.01,15,16602.01,14111.71
+2260,2025-05-02,Bookshelf,Furniture,North,5,4478.36,0,22391.79,22391.79
+1080,2025-05-02,Headphones,Electronics,West,1,2619.05,0,2619.05,2619.05
+1349,2025-05-03,Running Shoes,Footwear,West,3,3244.46,10,9733.39,8760.05
+2437,2025-05-03,Backpack,Accessories,North,1,1730.44,5,1730.44,1643.92
+2288,2025-05-03,Wrist Watch,Accessories,West,1,5359.03,0,5359.03,5359.03
+1132,2025-05-03,Headphones,Electronics,North,3,2493.39,0,7480.17,7480.17
+1868,2025-05-04,Bookshelf,Furniture,North,5,4711.57,0,23557.83,23557.83
+1410,2025-05-04,Formal Shoes,Footwear,North,2,3849.01,5,7698.02,7313.12
+1533,2025-05-04,Office Chair,Furniture,East,4,6577.86,0,26311.43,26311.43
+1575,2025-05-04,Study Table,Furniture,West,1,8126.93,15,8126.93,6907.89
+1357,2025-05-04,Bluetooth Speaker,Electronics,East,4,3554.99,0,14219.95,14219.95
+2024,2025-05-05,Bookshelf,Furniture,West,4,4707.56,5,18830.23,17888.72
+2162,2025-05-05,Smartphone,Electronics,East,5,21485.77,5,107428.83,102057.39
+1198,2025-05-05,Formal Shoes,Footwear,North,5,4020.51,5,20102.53,19097.4
+1590,2025-05-05,Backpack,Accessories,East,1,1741.4,0,1741.4,1741.4
+2389,2025-05-05,Wrist Watch,Accessories,West,6,5247.38,0,31484.31,31484.31
+1044,2025-05-05,Formal Shoes,Footwear,South,3,4123.0,0,12369.0,12369.0
+1449,2025-05-05,Laptop,Electronics,North,3,55934.09,10,167802.26,151022.03
+1405,2025-05-06,Water Bottle,Accessories,South,2,445.77,5,891.55,846.97
+1665,2025-05-06,Smartphone,Electronics,West,6,22934.18,0,137605.09,137605.09
+2229,2025-05-06,Backpack,Accessories,North,3,1760.06,15,5280.18,4488.15
+2319,2025-05-06,Formal Shoes,Footwear,South,3,4052.27,15,12156.8,10333.28
+2419,2025-05-07,Bookshelf,Furniture,North,2,4470.41,0,8940.82,8940.82
+1474,2025-05-07,Water Bottle,Accessories,West,2,461.46,0,922.93,922.93
+1021,2025-05-07,Bluetooth Speaker,Electronics,West,4,3521.48,0,14085.92,14085.92
+2084,2025-05-08,Headphones,Electronics,West,1,2553.73,15,2553.73,2170.67
+1166,2025-05-08,Smartphone,Electronics,North,2,22127.76,5,44255.52,42042.74
+1623,2025-05-08,Headphones,Electronics,West,2,2552.85,0,5105.7,5105.7
+1412,2025-05-08,Headphones,Electronics,East,6,2578.37,10,15470.22,13923.2
+1072,2025-05-09,Laptop,Electronics,East,3,52757.64,5,158272.92,150359.27
+1356,2025-05-10,Bluetooth Speaker,Electronics,East,2,3330.68,0,6661.37,6661.37
+2102,2025-05-10,Formal Shoes,Footwear,East,7,4055.41,0,28387.86,28387.86
+1163,2025-05-10,Formal Shoes,Footwear,West,1,3845.63,0,3845.63,3845.63
+1363,2025-05-10,Laptop,Electronics,East,1,56393.1,0,56393.1,56393.1
+1292,2025-05-11,Study Table,Furniture,West,2,7862.5,0,15725.0,15725.0
+1507,2025-05-11,Office Chair,Furniture,West,2,6389.67,0,12779.34,12779.34
+2054,2025-05-11,Formal Shoes,Footwear,West,3,4135.59,0,12406.77,12406.77
+2175,2025-05-11,Headphones,Electronics,East,2,2390.03,0,4780.06,4780.06
+2329,2025-05-12,Laptop,Electronics,North,3,56327.86,10,168983.58,152085.22
+1522,2025-05-12,Formal Shoes,Footwear,West,2,4186.6,15,8373.21,7117.23
+2147,2025-05-12,Study Table,Furniture,North,1,7673.52,5,7673.52,7289.84
+2489,2025-05-13,Headphones,Electronics,East,5,2520.41,0,12602.07,12602.07
+1466,2025-05-14,Running Shoes,Footwear,East,1,3115.37,0,3115.37,3115.37
+1061,2025-05-14,Office Chair,Furniture,North,1,6610.32,0,6610.32,6610.32
+1702,2025-05-14,Headphones,Electronics,West,1,2382.77,5,2382.77,2263.63
+2452,2025-05-14,Office Chair,Furniture,South,1,6489.76,0,6489.76,6489.76
+2000,2025-05-14,Backpack,Accessories,East,1,1786.24,0,1786.24,1786.24
+2159,2025-05-15,Smartphone,Electronics,North,3,21776.76,5,65330.28,62063.77
+1671,2025-05-15,Bluetooth Speaker,Electronics,South,2,3666.27,15,7332.54,6232.66
+1659,2025-05-15,Office Chair,Furniture,West,2,6200.89,0,12401.77,12401.77
+1381,2025-05-15,Study Table,Furniture,East,2,8163.23,0,16326.46,16326.46
+1970,2025-05-15,Wrist Watch,Accessories,West,3,5524.39,0,16573.18,16573.18
+1062,2025-05-16,Running Shoes,Footwear,East,5,3081.88,15,15409.41,13098.0
+2146,2025-05-16,Bookshelf,Furniture,North,3,4675.33,0,14025.99,14025.99
+1170,2025-05-16,Water Bottle,Accessories,North,3,431.15,0,1293.46,1293.46
+1036,2025-05-16,Backpack,Accessories,North,1,1867.04,5,1867.04,1773.69
+1534,2025-05-17,Running Shoes,Footwear,West,4,3065.29,5,12261.14,11648.08
+1176,2025-05-17,Headphones,Electronics,East,2,2392.85,0,4785.7,4785.7
+1509,2025-05-18,Running Shoes,Footwear,South,3,3255.58,10,9766.73,8790.06
+1678,2025-05-19,Smartphone,Electronics,South,1,22157.38,0,22157.38,22157.38
+1155,2025-05-19,Study Table,Furniture,North,2,7801.12,0,15602.25,15602.25
+2412,2025-05-19,Office Chair,Furniture,South,3,6393.33,0,19179.99,19179.99
+2064,2025-05-19,Formal Shoes,Footwear,West,2,4112.39,0,8224.78,8224.78
+1541,2025-05-19,Laptop,Electronics,East,4,57332.88,15,229331.5,194931.77
+2495,2025-05-19,Water Bottle,Accessories,South,3,458.91,0,1376.73,1376.73
+1070,2025-05-20,Study Table,Furniture,East,4,8083.86,15,32335.46,27485.14
+2491,2025-05-20,Bookshelf,Furniture,South,3,4463.78,0,13391.34,13391.34
+1179,2025-05-20,Backpack,Accessories,South,2,1807.2,5,3614.39,3433.67
+1889,2025-05-21,Running Shoes,Footwear,West,3,3348.35,0,10045.05,10045.05
+1226,2025-05-21,Laptop,Electronics,South,2,55362.61,15,110725.22,94116.44
+2271,2025-05-21,Smartphone,Electronics,South,2,20933.56,10,41867.13,37680.42
+1636,2025-05-21,Smartphone,Electronics,South,5,22340.09,0,111700.47,111700.47
+1651,2025-05-22,Water Bottle,Accessories,East,5,431.29,10,2156.46,1940.81
+2486,2025-05-22,Formal Shoes,Footwear,East,3,4197.73,0,12593.2,12593.2
+2399,2025-05-22,Laptop,Electronics,West,2,53315.45,0,106630.91,106630.91
+1255,2025-05-22,Headphones,Electronics,East,2,2621.88,10,5243.76,4719.38
+1200,2025-05-22,Running Shoes,Footwear,East,2,3148.76,10,6297.52,5667.77
+2439,2025-05-22,Laptop,Electronics,West,3,52598.53,0,157795.59,157795.59
+2467,2025-05-23,Office Chair,Furniture,West,3,6189.66,10,18568.97,16712.07
+2328,2025-05-23,Study Table,Furniture,East,5,7706.03,0,38530.16,38530.16
+1662,2025-05-23,Smartphone,Electronics,North,1,21581.8,10,21581.8,19423.62
+1013,2025-05-23,Formal Shoes,Footwear,North,3,4054.27,0,12162.82,12162.82
+1145,2025-05-23,Formal Shoes,Footwear,West,5,3897.55,5,19487.73,18513.34
+1148,2025-05-24,Wrist Watch,Accessories,South,1,5610.65,0,5610.65,5610.65
+2413,2025-05-24,Headphones,Electronics,West,4,2402.78,5,9611.11,9130.55
+1958,2025-05-24,Headphones,Electronics,East,1,2597.82,0,2597.82,2597.82
+1781,2025-05-24,Formal Shoes,Footwear,South,4,4143.29,15,16573.18,14087.2
+1336,2025-05-25,Running Shoes,Footwear,North,1,3200.93,5,3200.93,3040.88
+2304,2025-05-25,Laptop,Electronics,West,2,53543.83,15,107087.65,91024.5
+1996,2025-05-26,Wrist Watch,Accessories,East,3,5707.22,5,17121.66,16265.58
+2058,2025-05-26,Bookshelf,Furniture,West,5,4421.29,10,22106.45,19895.81
+2087,2025-05-26,Water Bottle,Accessories,West,5,460.93,0,2304.66,2304.66
+2142,2025-05-26,Wrist Watch,Accessories,East,1,5233.97,0,5233.97,5233.97
+1459,2025-05-26,Formal Shoes,Footwear,West,4,4195.64,10,16782.56,15104.3
+1321,2025-05-26,Study Table,Furniture,North,3,8178.99,15,24536.96,20856.42
+1793,2025-05-26,Laptop,Electronics,North,1,54376.11,0,54376.11,54376.11
+2327,2025-05-27,Formal Shoes,Footwear,South,5,3833.0,10,19165.02,17248.52
+1417,2025-05-27,Backpack,Accessories,West,3,1711.47,0,5134.42,5134.42
+1454,2025-05-27,Water Bottle,Accessories,North,7,430.16,0,3011.14,3011.14
+2080,2025-05-27,Formal Shoes,Footwear,West,4,4014.04,15,16056.16,13647.74
+2444,2025-05-28,Smartphone,Electronics,South,3,21140.6,0,63421.81,63421.81
+2340,2025-05-28,Formal Shoes,Footwear,South,1,3952.8,0,3952.8,3952.8
+2170,2025-05-28,Laptop,Electronics,East,4,54137.99,0,216551.97,216551.97
+1173,2025-05-28,Bluetooth Speaker,Electronics,South,1,3423.95,5,3423.95,3252.75
+1443,2025-05-28,Smartphone,Electronics,West,3,22161.65,10,66484.95,59836.46
+1850,2025-05-29,Bookshelf,Furniture,West,2,4635.72,0,9271.44,9271.44
+2492,2025-05-29,Study Table,Furniture,North,4,8023.69,0,32094.76,32094.76
+1012,2025-05-29,Smartphone,Electronics,West,1,22781.7,0,22781.7,22781.7
+2157,2025-05-29,Running Shoes,Footwear,South,7,3087.36,0,21611.55,21611.55
+1352,2025-05-30,Running Shoes,Footwear,North,4,3040.5,0,12162.0,12162.0
+1569,2025-05-30,Bluetooth Speaker,Electronics,North,3,3568.24,5,10704.71,10169.47
+1682,2025-05-30,Wrist Watch,Accessories,North,2,5656.48,15,11312.96,9616.02
+1559,2025-05-30,Running Shoes,Footwear,North,3,3164.1,0,9492.29,9492.29
+2448,2025-05-30,Office Chair,Furniture,East,1,6215.92,0,6215.92,6215.92
+1610,2025-05-30,Laptop,Electronics,East,4,53761.69,10,215046.76,193542.08
+2446,2025-05-31,Running Shoes,Footwear,North,4,3350.26,10,13401.06,12060.95
+1152,2025-05-31,Office Chair,Furniture,East,1,6437.86,0,6437.86,6437.86
+1810,2025-05-31,Smartphone,Electronics,East,3,21935.72,15,65807.15,55936.08
+1908,2025-05-31,Formal Shoes,Footwear,South,1,3870.97,15,3870.97,3290.32
+1361,2025-05-31,Office Chair,Furniture,South,1,6203.47,0,6203.47,6203.47
+1654,2025-06-01,Water Bottle,Accessories,West,3,429.96,0,1289.87,1289.87
+1520,2025-06-01,Headphones,Electronics,West,2,2424.05,0,4848.1,4848.1
+1615,2025-06-02,Laptop,Electronics,South,2,54723.53,0,109447.06,109447.06
+2483,2025-06-03,Water Bottle,Accessories,South,1,465.04,5,465.04,441.79
+2235,2025-06-03,Bookshelf,Furniture,South,4,4440.86,5,17763.42,16875.25
+1567,2025-06-03,Bookshelf,Furniture,North,2,4546.45,15,9092.89,7728.96
+1467,2025-06-04,Wrist Watch,Accessories,East,7,5622.59,0,39358.1,39358.1
+1159,2025-06-04,Laptop,Electronics,East,3,56144.1,0,168432.31,168432.31
+1732,2025-06-04,Bookshelf,Furniture,West,3,4336.4,0,13009.21,13009.21
+2481,2025-06-04,Wrist Watch,Accessories,West,5,5392.15,10,26960.76,24264.68
+2287,2025-06-04,Backpack,Accessories,West,1,1792.98,10,1792.98,1613.68
+1565,2025-06-05,Laptop,Electronics,West,2,57468.53,0,114937.06,114937.06
+1085,2025-06-06,Office Chair,Furniture,North,1,6319.9,15,6319.9,5371.91
+1943,2025-06-06,Office Chair,Furniture,East,3,6661.39,15,19984.18,16986.55
+1370,2025-06-06,Formal Shoes,Footwear,North,3,4041.05,5,12123.15,11516.99
+2078,2025-06-07,Bookshelf,Furniture,East,4,4460.49,0,17841.97,17841.97
+2003,2025-06-07,Wrist Watch,Accessories,West,2,5414.4,15,10828.79,9204.47
+1033,2025-06-07,Office Chair,Furniture,South,3,6212.65,10,18637.95,16774.16
+1555,2025-06-07,Formal Shoes,Footwear,South,4,3943.97,0,15775.87,15775.87
+1698,2025-06-07,Formal Shoes,Footwear,South,3,3906.0,0,11718.01,11718.01
+1735,2025-06-07,Bluetooth Speaker,Electronics,North,5,3565.97,0,17829.87,17829.87
+1323,2025-06-08,Water Bottle,Accessories,North,1,458.93,5,458.93,435.98
+1301,2025-06-08,Bluetooth Speaker,Electronics,North,3,3443.83,0,10331.49,10331.49
+1664,2025-06-08,Bluetooth Speaker,Electronics,South,3,3478.12,0,10434.36,10434.36
+1231,2025-06-08,Formal Shoes,Footwear,North,2,3813.35,0,7626.69,7626.69
+2070,2025-06-08,Office Chair,Furniture,West,6,6335.81,0,38014.85,38014.85
+1390,2025-06-08,Running Shoes,Footwear,West,3,3359.87,15,10079.61,8567.67
+1379,2025-06-10,Water Bottle,Accessories,South,2,440.04,0,880.08,880.08
+1056,2025-06-10,Laptop,Electronics,North,2,52525.78,5,105051.57,99798.99
+1644,2025-06-10,Bookshelf,Furniture,West,2,4671.45,0,9342.89,9342.89
+1156,2025-06-11,Smartphone,Electronics,North,3,22534.34,15,67603.02,57462.57
+2027,2025-06-11,Running Shoes,Footwear,South,4,3345.74,10,13382.97,12044.67
+1953,2025-06-11,Running Shoes,Footwear,North,7,3093.96,0,21657.75,21657.75
+1362,2025-06-11,Study Table,Furniture,West,1,8012.31,10,8012.31,7211.08
+2180,2025-06-11,Formal Shoes,Footwear,South,6,4146.71,10,24880.25,22392.23
+1606,2025-06-11,Formal Shoes,Footwear,South,3,4047.76,0,12143.29,12143.29
+2194,2025-06-12,Smartphone,Electronics,South,4,22126.15,15,88504.59,75228.9
+1212,2025-06-12,Water Bottle,Accessories,South,2,459.84,5,919.68,873.7
+2154,2025-06-13,Backpack,Accessories,North,3,1811.68,0,5435.05,5435.05
+1408,2025-06-13,Bluetooth Speaker,Electronics,West,2,3670.81,0,7341.62,7341.62
+2196,2025-06-13,Running Shoes,Footwear,West,2,3347.58,0,6695.17,6695.17
+1115,2025-06-13,Backpack,Accessories,North,6,1724.5,0,10347.02,10347.02
+1588,2025-06-13,Smartphone,Electronics,South,5,21560.58,15,107802.9,91632.46
+1771,2025-06-13,Bluetooth Speaker,Electronics,South,2,3644.96,0,7289.92,7289.92
+2119,2025-06-14,Bluetooth Speaker,Electronics,West,2,3347.17,10,6694.34,6024.91
+1925,2025-06-14,Backpack,Accessories,North,1,1724.82,0,1724.82,1724.82
+1369,2025-06-14,Smartphone,Electronics,East,2,21076.15,15,42152.3,35829.46
+2386,2025-06-14,Office Chair,Furniture,North,1,6671.75,10,6671.75,6004.57
+1783,2025-06-14,Study Table,Furniture,South,4,8183.04,10,32732.16,29458.94
+2269,2025-06-14,Office Chair,Furniture,East,4,6300.15,0,25200.62,25200.62
+2139,2025-06-15,Wrist Watch,Accessories,North,3,5357.4,10,16072.19,14464.97
+1913,2025-06-15,Wrist Watch,Accessories,East,3,5252.97,15,15758.91,13395.07
+1620,2025-06-15,Bluetooth Speaker,Electronics,East,4,3427.42,10,13709.69,12338.72
+2283,2025-06-16,Formal Shoes,Footwear,West,1,3995.0,0,3995.0,3995.0
+2385,2025-06-16,Smartphone,Electronics,North,5,23046.88,10,115234.39,103710.95
+1216,2025-06-16,Laptop,Electronics,West,1,53863.52,0,53863.52,53863.52
+1570,2025-06-16,Running Shoes,Footwear,East,7,3129.7,5,21907.87,20812.48
+1127,2025-06-17,Bookshelf,Furniture,East,2,4617.55,5,9235.11,8773.35
+2295,2025-06-17,Formal Shoes,Footwear,South,3,4058.0,0,12173.99,12173.99
+1426,2025-06-17,Wrist Watch,Accessories,East,2,5400.19,5,10800.38,10260.36
+2264,2025-06-17,Headphones,Electronics,North,5,2567.37,0,12836.85,12836.85
+1566,2025-06-18,Formal Shoes,Footwear,North,6,3933.89,15,23603.37,20062.86
+1254,2025-06-18,Headphones,Electronics,South,4,2572.16,10,10288.64,9259.78
+2251,2025-06-19,Bookshelf,Furniture,West,3,4690.03,5,14070.08,13366.58
+1739,2025-06-19,Bluetooth Speaker,Electronics,East,2,3352.23,0,6704.46,6704.46
+1728,2025-06-19,Wrist Watch,Accessories,East,1,5335.81,0,5335.81,5335.81
+1429,2025-06-19,Water Bottle,Accessories,East,2,432.43,5,864.86,821.62
+1918,2025-06-19,Bookshelf,Furniture,West,4,4407.11,10,17628.43,15865.59
+1581,2025-06-19,Running Shoes,Footwear,East,1,3073.9,0,3073.9,3073.9
+1949,2025-06-19,Bookshelf,Furniture,North,3,4332.7,15,12998.09,11048.38
+2232,2025-06-19,Smartphone,Electronics,North,3,21007.87,5,63023.61,59872.43
+1461,2025-06-19,Headphones,Electronics,East,2,2557.78,15,5115.56,4348.23
+1845,2025-06-19,Office Chair,Furniture,South,4,6176.78,15,24707.12,21001.05
+1876,2025-06-19,Backpack,Accessories,West,2,1848.13,10,3696.27,3326.64
+1813,2025-06-19,Bookshelf,Furniture,West,3,4392.25,0,13176.75,13176.75
+1322,2025-06-20,Smartphone,Electronics,East,1,22182.03,0,22182.03,22182.03
+2267,2025-06-20,Formal Shoes,Footwear,East,2,4155.67,0,8311.35,8311.35
+2246,2025-06-20,Bookshelf,Furniture,North,6,4527.19,15,27163.12,23088.65
+2387,2025-06-21,Smartphone,Electronics,West,1,21165.64,0,21165.64,21165.64
+1686,2025-06-21,Laptop,Electronics,East,1,56424.11,5,56424.11,53602.9
+2342,2025-06-21,Study Table,Furniture,East,2,7813.67,0,15627.34,15627.34
+2402,2025-06-21,Wrist Watch,Accessories,South,3,5667.83,5,17003.5,16153.32
+2055,2025-06-21,Study Table,Furniture,East,1,7888.77,10,7888.77,7099.89
+1007,2025-06-22,Smartphone,Electronics,East,3,21104.04,0,63312.12,63312.12
+1146,2025-06-22,Laptop,Electronics,North,4,54968.69,0,219874.74,219874.74
+1235,2025-06-23,Smartphone,Electronics,North,2,21930.33,0,43860.66,43860.66
+2257,2025-06-23,Running Shoes,Footwear,West,2,3240.48,0,6480.97,6480.97
+2006,2025-06-23,Backpack,Accessories,South,1,1820.52,15,1820.52,1547.44
+1319,2025-06-23,Water Bottle,Accessories,East,2,454.4,15,908.81,772.49
+1875,2025-06-24,Bookshelf,Furniture,West,8,4646.39,0,37171.12,37171.12
+2498,2025-06-24,Headphones,Electronics,North,3,2400.6,0,7201.81,7201.81
+2022,2025-06-24,Smartphone,Electronics,East,6,22666.47,0,135998.84,135998.84
+1830,2025-06-25,Formal Shoes,Footwear,North,2,3943.7,0,7887.4,7887.4
+1748,2025-06-25,Headphones,Electronics,South,3,2596.98,0,7790.95,7790.95
+1316,2025-06-25,Bluetooth Speaker,Electronics,North,6,3354.52,15,20127.09,17108.03
+1808,2025-06-25,Bluetooth Speaker,Electronics,West,3,3574.68,15,10724.04,9115.43
+1792,2025-06-26,Headphones,Electronics,South,2,2584.41,0,5168.83,5168.83
+1008,2025-06-26,Wrist Watch,Accessories,West,1,5370.49,0,5370.49,5370.49
+1502,2025-06-26,Water Bottle,Accessories,East,5,457.71,10,2288.55,2059.7
+2056,2025-06-26,Laptop,Electronics,North,1,54514.68,0,54514.68,54514.68
+1090,2025-06-26,Bluetooth Speaker,Electronics,South,4,3600.25,5,14401.0,13680.95
+1584,2025-06-26,Laptop,Electronics,West,5,54905.24,0,274526.2,274526.2
+1492,2025-06-27,Headphones,Electronics,South,2,2443.91,15,4887.82,4154.65
+2019,2025-06-27,Study Table,Furniture,West,4,7781.04,0,31124.15,31124.15
+1303,2025-06-28,Bookshelf,Furniture,North,2,4602.32,15,9204.64,7823.94
+1599,2025-06-28,Bookshelf,Furniture,North,1,4655.48,10,4655.48,4189.93
+1342,2025-06-28,Laptop,Electronics,East,5,54531.93,5,272659.66,259026.68
+1587,2025-06-28,Formal Shoes,Footwear,West,2,3839.05,15,7678.1,6526.39
+2285,2025-06-28,Wrist Watch,Accessories,South,3,5541.07,10,16623.22,14960.9
+1586,2025-06-28,Study Table,Furniture,West,6,7874.45,0,47246.72,47246.72
+1742,2025-06-29,Study Table,Furniture,South,6,8229.62,15,49377.7,41971.04
+1650,2025-06-29,Running Shoes,Footwear,North,2,3140.64,0,6281.28,6281.28
+2472,2025-06-29,Study Table,Furniture,South,1,8382.02,10,8382.02,7543.82
+2166,2025-06-29,Wrist Watch,Accessories,North,6,5676.87,5,34061.23,32358.17
+1087,2025-06-29,Water Bottle,Accessories,East,1,450.42,15,450.42,382.86
+1281,2025-06-29,Laptop,Electronics,West,1,53247.73,0,53247.73,53247.73
+1310,2025-06-30,Backpack,Accessories,West,3,1723.35,5,5170.06,4911.56
+1895,2025-06-30,Backpack,Accessories,West,3,1796.47,10,5389.4,4850.46
+1973,2025-06-30,Bookshelf,Furniture,South,1,4494.09,5,4494.09,4269.39
+1711,2025-07-01,Office Chair,Furniture,East,1,6765.4,0,6765.4,6765.4
+1079,2025-07-01,Backpack,Accessories,North,3,1869.14,5,5607.43,5327.06
+2256,2025-07-01,Smartphone,Electronics,South,4,23033.15,0,92132.6,92132.6
+1701,2025-07-02,Running Shoes,Footwear,East,3,3204.31,15,9612.92,8170.98
+1364,2025-07-02,Laptop,Electronics,East,3,57011.89,0,171035.67,171035.67
+1078,2025-07-03,Office Chair,Furniture,South,5,6618.34,15,33091.72,28127.96
+1901,2025-07-03,Formal Shoes,Footwear,North,3,3840.99,15,11522.98,9794.53
+2425,2025-07-03,Study Table,Furniture,South,3,7791.25,0,23373.75,23373.75
+2112,2025-07-03,Bluetooth Speaker,Electronics,West,4,3372.16,0,13488.63,13488.63
+1516,2025-07-04,Backpack,Accessories,South,3,1868.91,5,5606.72,5326.38
+1955,2025-07-04,Headphones,Electronics,West,3,2544.9,0,7634.69,7634.69
+1249,2025-07-05,Smartphone,Electronics,East,3,23058.04,0,69174.12,69174.12
+1327,2025-07-05,Study Table,Furniture,East,3,7744.21,0,23232.63,23232.63
+1260,2025-07-05,Backpack,Accessories,North,7,1816.86,5,12718.02,12082.12
+1376,2025-07-05,Running Shoes,Footwear,North,7,3343.83,0,23406.81,23406.81
+1387,2025-07-05,Backpack,Accessories,North,4,1750.36,0,7001.45,7001.45
+1420,2025-07-05,Backpack,Accessories,West,2,1761.95,5,3523.9,3347.7
+1964,2025-07-06,Backpack,Accessories,North,3,1711.91,0,5135.72,5135.72
+1093,2025-07-06,Running Shoes,Footwear,East,1,3062.39,15,3062.39,2603.03
+2282,2025-07-06,Running Shoes,Footwear,East,4,3098.67,15,12394.69,10535.49
+1318,2025-07-06,Bookshelf,Furniture,West,4,4688.07,5,18752.29,17814.68
+2368,2025-07-07,Backpack,Accessories,South,6,1863.6,0,11181.61,11181.61
+2435,2025-07-07,Headphones,Electronics,South,6,2537.04,15,15222.26,12938.92
+2129,2025-07-08,Bluetooth Speaker,Electronics,East,3,3345.41,10,10036.22,9032.6
+1335,2025-07-08,Water Bottle,Accessories,West,1,470.12,5,470.12,446.61
+1367,2025-07-08,Backpack,Accessories,West,6,1758.01,0,10548.06,10548.06
+2471,2025-07-09,Running Shoes,Footwear,East,3,3159.31,0,9477.92,9477.92
+1508,2025-07-09,Smartphone,Electronics,South,2,22078.4,0,44156.8,44156.8
+1014,2025-07-09,Bookshelf,Furniture,South,4,4369.28,0,17477.11,17477.11
+2107,2025-07-10,Smartphone,Electronics,South,1,21447.19,5,21447.19,20374.83
+1637,2025-07-10,Water Bottle,Accessories,South,4,468.17,0,1872.68,1872.68
+1854,2025-07-10,Bookshelf,Furniture,West,5,4357.29,5,21786.46,20697.14
+1528,2025-07-11,Laptop,Electronics,West,5,55648.09,15,278240.47,236504.4
+1824,2025-07-11,Laptop,Electronics,North,3,57156.04,10,171468.11,154321.3
+1486,2025-07-11,Running Shoes,Footwear,West,1,3183.53,5,3183.53,3024.35
+1625,2025-07-12,Formal Shoes,Footwear,West,2,3830.21,0,7660.41,7660.41
+2174,2025-07-12,Wrist Watch,Accessories,South,4,5723.32,10,22893.29,20603.96
+2140,2025-07-12,Backpack,Accessories,East,6,1876.71,0,11260.24,11260.24
+1576,2025-07-13,Smartphone,Electronics,West,2,21887.95,10,43775.89,39398.3
+2221,2025-07-13,Backpack,Accessories,East,2,1778.51,0,3557.02,3557.02
+2085,2025-07-13,Office Chair,Furniture,North,2,6345.94,5,12691.87,12057.28
+1994,2025-07-15,Bookshelf,Furniture,South,1,4540.07,15,4540.07,3859.06
+1266,2025-07-15,Wrist Watch,Accessories,West,2,5516.81,5,11033.61,10481.93
+2026,2025-07-15,Water Bottle,Accessories,North,1,462.99,0,462.99,462.99
+1116,2025-07-16,Bluetooth Speaker,Electronics,South,4,3378.48,0,13513.93,13513.93
+2313,2025-07-16,Bookshelf,Furniture,South,6,4376.58,5,26259.5,24946.52
+2289,2025-07-16,Smartphone,Electronics,West,3,21649.57,15,64948.71,55206.4
+1676,2025-07-16,Headphones,Electronics,West,4,2419.74,0,9678.96,9678.96
+2370,2025-07-16,Water Bottle,Accessories,West,1,436.1,15,436.1,370.69
+2010,2025-07-16,Running Shoes,Footwear,East,2,3236.47,10,6472.94,5825.65
+2434,2025-07-16,Bookshelf,Furniture,East,1,4484.41,0,4484.41,4484.41
+1206,2025-07-17,Water Bottle,Accessories,North,6,463.16,15,2778.95,2362.11
+2098,2025-07-17,Formal Shoes,Footwear,North,2,3898.86,0,7797.73,7797.73
+2430,2025-07-17,Bluetooth Speaker,Electronics,East,1,3441.52,0,3441.52,3441.52
+1655,2025-07-17,Smartphone,Electronics,South,5,21430.38,15,107151.9,91079.11
+1922,2025-07-17,Study Table,Furniture,South,4,8032.19,0,32128.76,32128.76
+1091,2025-07-17,Wrist Watch,Accessories,West,5,5329.54,0,26647.72,26647.72
+1366,2025-07-17,Bookshelf,Furniture,West,3,4713.18,5,14139.53,13432.55
+2186,2025-07-18,Laptop,Electronics,North,5,57442.75,0,287213.76,287213.76
+2177,2025-07-18,Water Bottle,Accessories,East,3,439.71,15,1319.13,1121.26
+2356,2025-07-18,Bookshelf,Furniture,East,2,4723.18,0,9446.36,9446.36
+1772,2025-07-18,Backpack,Accessories,East,4,1781.52,0,7126.1,7126.1
+1657,2025-07-18,Wrist Watch,Accessories,North,2,5456.47,10,10912.95,9821.66
+1718,2025-07-18,Study Table,Furniture,North,3,7743.85,0,23231.56,23231.56
+1122,2025-07-19,Bookshelf,Furniture,North,1,4575.99,5,4575.99,4347.19
+1120,2025-07-19,Running Shoes,Footwear,North,5,3212.23,15,16061.15,13651.98
+1554,2025-07-19,Bookshelf,Furniture,South,3,4437.32,0,13311.95,13311.95
+1355,2025-07-19,Formal Shoes,Footwear,East,3,3817.41,5,11452.24,10879.63
+1934,2025-07-19,Water Bottle,Accessories,South,6,432.82,0,2596.94,2596.94
+2298,2025-07-19,Wrist Watch,Accessories,North,4,5542.86,0,22171.45,22171.45
+2363,2025-07-20,Wrist Watch,Accessories,West,2,5227.04,15,10454.07,8885.96
+1124,2025-07-21,Wrist Watch,Accessories,South,6,5535.42,0,33212.49,33212.49
+1754,2025-07-21,Wrist Watch,Accessories,North,1,5527.31,5,5527.31,5250.94
+2216,2025-07-21,Running Shoes,Footwear,North,2,3143.51,0,6287.01,6287.01
+1882,2025-07-21,Office Chair,Furniture,East,5,6472.08,0,32360.4,32360.4
+2208,2025-07-21,Wrist Watch,Accessories,South,2,5741.53,10,11483.05,10334.74
+1638,2025-07-22,Water Bottle,Accessories,North,3,441.25,15,1323.74,1125.18
+1938,2025-07-22,Water Bottle,Accessories,North,1,428.89,0,428.89,428.89
+1020,2025-07-22,Water Bottle,Accessories,North,3,448.15,0,1344.45,1344.45
+1444,2025-07-22,Bookshelf,Furniture,East,4,4704.57,0,18818.3,18818.3
+1593,2025-07-22,Laptop,Electronics,West,3,56305.64,0,168916.91,168916.91
+1295,2025-07-23,Bluetooth Speaker,Electronics,West,8,3339.81,0,26718.45,26718.45
+2053,2025-07-23,Smartphone,Electronics,North,5,22419.19,0,112095.97,112095.97
+1514,2025-07-23,Office Chair,Furniture,West,4,6533.85,0,26135.41,26135.41
+2038,2025-07-23,Office Chair,Furniture,South,1,6662.61,0,6662.61,6662.61
+2016,2025-07-24,Bookshelf,Furniture,North,1,4576.35,5,4576.35,4347.53
+1038,2025-07-24,Water Bottle,Accessories,West,4,456.74,5,1826.98,1735.63
+1086,2025-07-24,Bookshelf,Furniture,East,1,4400.37,0,4400.37,4400.37
+1263,2025-07-25,Running Shoes,Footwear,West,8,3259.55,5,26076.41,24772.59
+2047,2025-07-25,Study Table,Furniture,North,2,7960.58,10,15921.17,14329.05
+1189,2025-07-26,Backpack,Accessories,West,1,1858.49,0,1858.49,1858.49
+2020,2025-07-26,Wrist Watch,Accessories,West,3,5227.56,0,15682.67,15682.67
+1831,2025-07-26,Laptop,Electronics,North,4,53506.3,15,214025.2,181921.42
+2286,2025-07-27,Bluetooth Speaker,Electronics,South,2,3603.87,0,7207.73,7207.73
+1098,2025-07-27,Backpack,Accessories,East,2,1860.07,0,3720.14,3720.14
+2207,2025-07-27,Laptop,Electronics,East,1,55593.61,5,55593.61,52813.93
+2377,2025-07-27,Smartphone,Electronics,West,4,21365.69,15,85462.77,72643.35
+1697,2025-07-28,Smartphone,Electronics,West,2,22079.03,0,44158.07,44158.07
+1999,2025-07-29,Bookshelf,Furniture,East,3,4322.96,5,12968.89,12320.45
+1608,2025-07-29,Water Bottle,Accessories,West,1,449.63,15,449.63,382.19
+1574,2025-07-29,Water Bottle,Accessories,East,6,449.97,15,2699.81,2294.84
+2478,2025-07-29,Water Bottle,Accessories,North,1,468.65,5,468.65,445.22
+1776,2025-07-30,Study Table,Furniture,West,2,7906.43,5,15812.87,15022.23
+2449,2025-07-30,Wrist Watch,Accessories,East,1,5413.54,15,5413.54,4601.51
+2315,2025-07-30,Backpack,Accessories,South,2,1813.74,0,3627.49,3627.49
+2394,2025-07-30,Office Chair,Furniture,South,2,6784.76,10,13569.52,12212.57
+1648,2025-07-30,Wrist Watch,Accessories,South,3,5602.61,0,16807.83,16807.83
+1190,2025-07-31,Laptop,Electronics,West,3,53281.7,0,159845.11,159845.11
+1435,2025-07-31,Bluetooth Speaker,Electronics,West,1,3396.36,10,3396.36,3056.72
+1744,2025-07-31,Formal Shoes,Footwear,West,6,4152.71,0,24916.25,24916.25
+1518,2025-07-31,Laptop,Electronics,North,1,55343.89,0,55343.89,55343.89
+1500,2025-07-31,Study Table,Furniture,North,1,7820.12,10,7820.12,7038.11
+2334,2025-07-31,Running Shoes,Footwear,North,1,3116.14,5,3116.14,2960.33
+2204,2025-07-31,Office Chair,Furniture,North,3,6657.54,0,19972.61,19972.61
+2065,2025-07-31,Headphones,Electronics,North,3,2420.97,0,7262.91,7262.91
+2475,2025-08-01,Headphones,Electronics,South,5,2583.88,10,12919.39,11627.45
+1977,2025-08-01,Bookshelf,Furniture,West,4,4599.12,5,18396.46,17476.64
+1117,2025-08-01,Running Shoes,Footwear,West,1,3145.88,5,3145.88,2988.59
+1473,2025-08-01,Bluetooth Speaker,Electronics,North,5,3517.23,5,17586.16,16706.85
+1506,2025-08-02,Backpack,Accessories,North,3,1805.4,5,5416.2,5145.39
+2392,2025-08-02,Bluetooth Speaker,Electronics,North,5,3607.59,5,18037.97,17136.07
+1904,2025-08-02,Water Bottle,Accessories,South,2,441.57,10,883.14,794.83
+2189,2025-08-02,Office Chair,Furniture,East,4,6547.38,5,26189.54,24880.06
+1858,2025-08-02,Wrist Watch,Accessories,West,7,5490.47,10,38433.3,34589.97
+1456,2025-08-02,Headphones,Electronics,West,1,2608.48,0,2608.48,2608.48
+1603,2025-08-03,Wrist Watch,Accessories,West,6,5300.83,5,31804.96,30214.71
+2406,2025-08-03,Office Chair,Furniture,North,1,6660.61,0,6660.61,6660.61
+1807,2025-08-03,Running Shoes,Footwear,North,2,3164.25,0,6328.5,6328.5
+2414,2025-08-03,Headphones,Electronics,East,4,2565.08,0,10260.34,10260.34
+1128,2025-08-04,Study Table,Furniture,South,1,8267.93,5,8267.93,7854.53
+1856,2025-08-04,Water Bottle,Accessories,South,1,467.38,0,467.38,467.38
+2061,2025-08-04,Water Bottle,Accessories,South,7,455.05,5,3185.38,3026.11
+1839,2025-08-04,Water Bottle,Accessories,East,2,432.04,10,864.09,777.68
+2051,2025-08-04,Formal Shoes,Footwear,East,3,3853.79,15,11561.37,9827.16
+2323,2025-08-04,Bookshelf,Furniture,East,3,4707.26,0,14121.78,14121.78
+2164,2025-08-05,Bookshelf,Furniture,East,4,4431.74,0,17726.95,17726.95
+1483,2025-08-05,Bookshelf,Furniture,South,2,4590.17,10,9180.35,8262.32
+1661,2025-08-05,Bluetooth Speaker,Electronics,North,2,3465.8,15,6931.59,5891.85
+1798,2025-08-05,Running Shoes,Footwear,East,5,3312.51,5,16562.54,15734.41
+1897,2025-08-05,Laptop,Electronics,West,3,55125.01,0,165375.04,165375.04
+1054,2025-08-05,Bluetooth Speaker,Electronics,West,2,3660.06,10,7320.12,6588.11
+1614,2025-08-06,Smartphone,Electronics,North,1,22519.18,15,22519.18,19141.3
+1175,2025-08-06,Smartphone,Electronics,North,2,22098.04,15,44196.07,37566.66
+1995,2025-08-06,Headphones,Electronics,South,1,2438.63,0,2438.63,2438.63
+1154,2025-08-06,Bluetooth Speaker,Electronics,West,1,3517.64,0,3517.64,3517.64
+1270,2025-08-07,Bookshelf,Furniture,North,1,4574.3,0,4574.3,4574.3
+2431,2025-08-07,Study Table,Furniture,North,5,8158.44,10,40792.22,36713.0
+2241,2025-08-07,Wrist Watch,Accessories,East,2,5691.29,0,11382.58,11382.58
+2236,2025-08-07,Backpack,Accessories,North,3,1721.69,5,5165.06,4906.81
+1823,2025-08-08,Formal Shoes,Footwear,North,4,3953.33,0,15813.31,15813.31
+1639,2025-08-08,Water Bottle,Accessories,South,2,431.6,0,863.21,863.21
+1077,2025-08-09,Headphones,Electronics,South,1,2385.46,0,2385.46,2385.46
+1293,2025-08-09,Headphones,Electronics,North,4,2407.3,10,9629.19,8666.27
+2193,2025-08-09,Headphones,Electronics,North,1,2539.06,10,2539.06,2285.15
+1268,2025-08-09,Formal Shoes,Footwear,East,3,4155.24,5,12465.71,11842.42
+1272,2025-08-10,Smartphone,Electronics,North,6,22538.1,0,135228.57,135228.57
+1864,2025-08-10,Water Bottle,Accessories,East,1,460.2,5,460.2,437.19
+2306,2025-08-11,Backpack,Accessories,West,2,1748.02,0,3496.04,3496.04
+2300,2025-08-11,Bluetooth Speaker,Electronics,South,3,3668.9,0,11006.71,11006.71
+2290,2025-08-11,Wrist Watch,Accessories,North,1,5658.03,10,5658.03,5092.23
+1300,2025-08-12,Wrist Watch,Accessories,West,4,5445.25,0,21780.99,21780.99
+1341,2025-08-12,Smartphone,Electronics,West,4,22982.11,0,91928.44,91928.44
+1332,2025-08-13,Laptop,Electronics,North,3,54509.72,15,163529.17,138999.79
+1853,2025-08-13,Wrist Watch,Accessories,South,3,5372.57,15,16117.71,13700.05
+1616,2025-08-13,Smartphone,Electronics,North,4,22606.39,0,90425.56,90425.56
+2111,2025-08-13,Bluetooth Speaker,Electronics,West,1,3392.54,15,3392.54,2883.66
+2012,2025-08-13,Laptop,Electronics,East,2,53359.39,15,106718.78,90710.96
+2167,2025-08-14,Laptop,Electronics,North,3,57333.17,0,171999.52,171999.52
+2456,2025-08-14,Study Table,Furniture,South,7,7895.74,0,55270.16,55270.16
+2270,2025-08-14,Water Bottle,Accessories,North,5,432.79,0,2163.97,2163.97
+1647,2025-08-14,Bookshelf,Furniture,North,1,4600.09,15,4600.09,3910.08
+1446,2025-08-15,Water Bottle,Accessories,North,2,439.04,5,878.08,834.18
+1110,2025-08-15,Wrist Watch,Accessories,West,4,5673.25,10,22693.01,20423.71
+1309,2025-08-15,Water Bottle,Accessories,South,4,441.13,0,1764.51,1764.51
+2474,2025-08-15,Study Table,Furniture,West,2,7731.03,15,15462.06,13142.75
+1333,2025-08-16,Wrist Watch,Accessories,West,1,5381.71,15,5381.71,4574.45
+2293,2025-08-16,Headphones,Electronics,South,1,2452.01,5,2452.01,2329.41
+1215,2025-08-16,Headphones,Electronics,South,3,2548.5,0,7645.5,7645.5
+1920,2025-08-17,Office Chair,Furniture,North,2,6762.92,10,13525.85,12173.27
+2224,2025-08-17,Study Table,Furniture,North,1,8101.16,0,8101.16,8101.16
+1741,2025-08-17,Laptop,Electronics,South,1,53708.67,0,53708.67,53708.67
+2059,2025-08-17,Smartphone,Electronics,West,4,21738.36,0,86953.42,86953.42
+1761,2025-08-17,Laptop,Electronics,East,4,53698.13,5,214792.51,204052.88
+1583,2025-08-17,Bookshelf,Furniture,North,1,4451.01,15,4451.01,3783.36
+1712,2025-08-17,Headphones,Electronics,North,7,2383.66,10,16685.64,15017.08
+2361,2025-08-17,Laptop,Electronics,South,3,57180.82,0,171542.45,171542.45
+2458,2025-08-18,Backpack,Accessories,East,4,1885.58,10,7542.34,6788.11
+1314,2025-08-19,Wrist Watch,Accessories,West,1,5583.51,0,5583.51,5583.51
+1933,2025-08-19,Water Bottle,Accessories,South,1,445.7,0,445.7,445.7
+1112,2025-08-19,Study Table,Furniture,East,2,8201.42,15,16402.84,13942.41
+2171,2025-08-19,Formal Shoes,Footwear,North,3,3809.1,0,11427.3,11427.3
+1884,2025-08-19,Formal Shoes,Footwear,North,5,4063.38,10,20316.91,18285.22
+2423,2025-08-20,Formal Shoes,Footwear,South,4,3896.2,10,15584.82,14026.34
+2442,2025-08-20,Wrist Watch,Accessories,South,4,5427.48,15,21709.92,18453.43
+2141,2025-08-20,Formal Shoes,Footwear,South,3,4183.93,0,12551.79,12551.79
+1383,2025-08-20,Headphones,Electronics,South,3,2599.67,5,7799.01,7409.06
+1028,2025-08-21,Laptop,Electronics,East,1,57495.99,15,57495.99,48871.59
+1269,2025-08-21,Running Shoes,Footwear,East,4,3173.12,0,12692.47,12692.47
+1238,2025-08-21,Bookshelf,Furniture,East,5,4577.77,15,22888.86,19455.53
+2217,2025-08-21,Wrist Watch,Accessories,West,3,5718.14,0,17154.42,17154.42
+1245,2025-08-21,Bookshelf,Furniture,West,4,4576.72,15,18306.88,15560.85
+1188,2025-08-21,Smartphone,Electronics,South,4,21591.94,0,86367.75,86367.75
+2228,2025-08-21,Running Shoes,Footwear,South,3,3181.4,10,9544.2,8589.78
+1634,2025-08-22,Laptop,Electronics,North,2,57705.11,5,115410.22,109639.71
+1855,2025-08-22,Study Table,Furniture,West,3,8268.57,15,24805.7,21084.85
+2234,2025-08-22,Bluetooth Speaker,Electronics,South,2,3527.64,0,7055.28,7055.28
+1223,2025-08-22,Study Table,Furniture,West,5,7759.37,5,38796.87,36857.03
+1104,2025-08-22,Running Shoes,Footwear,North,5,3323.56,10,16617.82,14956.04
+2382,2025-08-22,Wrist Watch,Accessories,South,3,5318.88,10,15956.64,14360.98
+2451,2025-08-23,Study Table,Furniture,North,2,8053.8,0,16107.6,16107.6
+1628,2025-08-23,Water Bottle,Accessories,South,3,457.39,0,1372.16,1372.16
+2226,2025-08-23,Formal Shoes,Footwear,South,4,4142.16,10,16568.66,14911.79
+2460,2025-08-23,Bookshelf,Furniture,East,4,4345.22,15,17380.9,14773.77
+1063,2025-08-23,Bookshelf,Furniture,South,1,4693.06,0,4693.06,4693.06
+2041,2025-08-23,Smartphone,Electronics,East,4,22436.14,5,89744.55,85257.32
+1064,2025-08-23,Wrist Watch,Accessories,South,6,5774.15,0,34644.9,34644.9
+1262,2025-08-23,Water Bottle,Accessories,West,5,470.88,0,2354.41,2354.41
+1220,2025-08-24,Study Table,Furniture,East,2,8133.47,5,16266.95,15453.6
+1930,2025-08-24,Bluetooth Speaker,Electronics,South,5,3441.1,0,17205.5,17205.5
+1870,2025-08-24,Formal Shoes,Footwear,South,5,4120.5,5,20602.52,19572.39
+1523,2025-08-24,Headphones,Electronics,North,6,2558.19,0,15349.16,15349.16
+2369,2025-08-24,Study Table,Furniture,South,3,8118.23,0,24354.7,24354.7
+2099,2025-08-24,Bluetooth Speaker,Electronics,North,1,3594.85,10,3594.85,3235.36
+1438,2025-08-24,Backpack,Accessories,East,2,1771.62,0,3543.24,3543.24
+2418,2025-08-25,Study Table,Furniture,North,3,7611.6,5,22834.81,21693.07
+2490,2025-08-25,Bluetooth Speaker,Electronics,South,6,3372.42,0,20234.54,20234.54
+2213,2025-08-25,Headphones,Electronics,South,2,2480.62,10,4961.23,4465.11
+1956,2025-08-25,Formal Shoes,Footwear,West,3,3943.5,0,11830.49,11830.49
+1313,2025-08-25,Wrist Watch,Accessories,South,4,5529.87,15,22119.5,18801.58
+1683,2025-08-26,Bookshelf,Furniture,North,3,4541.26,5,13623.78,12942.59
+1407,2025-08-26,Office Chair,Furniture,East,2,6396.13,0,12792.25,12792.25
+2094,2025-08-26,Bluetooth Speaker,Electronics,South,4,3602.0,0,14407.99,14407.99
+1849,2025-08-26,Laptop,Electronics,South,3,52798.95,0,158396.85,158396.85
+1912,2025-08-27,Bluetooth Speaker,Electronics,North,1,3653.12,0,3653.12,3653.12
+1133,2025-08-27,Bluetooth Speaker,Electronics,North,6,3414.69,0,20488.11,20488.11
+2318,2025-08-27,Backpack,Accessories,South,4,1724.08,10,6896.33,6206.7
+1469,2025-08-27,Study Table,Furniture,East,3,7727.77,15,23183.32,19705.82
+2279,2025-08-27,Wrist Watch,Accessories,West,1,5297.49,15,5297.49,4502.87
+1515,2025-08-27,Backpack,Accessories,East,4,1826.77,0,7307.08,7307.08
+1100,2025-08-27,Formal Shoes,Footwear,West,2,3976.86,0,7953.73,7953.73
+2073,2025-08-28,Backpack,Accessories,West,1,1878.27,10,1878.27,1690.44
+1046,2025-08-28,Bluetooth Speaker,Electronics,South,3,3343.96,15,10031.88,8527.1
+1389,2025-08-28,Backpack,Accessories,South,2,1733.36,0,3466.72,3466.72
+1123,2025-08-28,Headphones,Electronics,South,3,2620.18,10,7860.54,7074.49
+2115,2025-08-28,Study Table,Furniture,North,3,8294.13,10,24882.39,22394.15
+2421,2025-08-29,Bluetooth Speaker,Electronics,West,4,3594.01,0,14376.05,14376.05
+1517,2025-08-29,Bookshelf,Furniture,East,3,4686.45,0,14059.35,14059.35
+1162,2025-08-29,Formal Shoes,Footwear,South,4,3976.19,0,15904.75,15904.75
+1185,2025-08-29,Bookshelf,Furniture,South,5,4458.76,0,22293.78,22293.78
+2322,2025-08-29,Formal Shoes,Footwear,East,1,4005.07,5,4005.07,3804.82
+1210,2025-08-29,Study Table,Furniture,West,4,7870.85,15,31483.4,26760.89
+2281,2025-08-29,Office Chair,Furniture,East,3,6790.84,0,20372.52,20372.52
+1658,2025-08-30,Smartphone,Electronics,South,1,20936.72,0,20936.72,20936.72
+1815,2025-08-30,Office Chair,Furniture,West,1,6500.31,15,6500.31,5525.26
+1451,2025-08-30,Smartphone,Electronics,South,4,22398.62,0,89594.49,89594.49
+2380,2025-08-30,Wrist Watch,Accessories,North,3,5250.19,15,15750.57,13387.98
+2068,2025-08-31,Backpack,Accessories,South,1,1719.69,5,1719.69,1633.71
+2100,2025-08-31,Running Shoes,Footwear,East,3,3258.06,0,9774.18,9774.18
+1758,2025-08-31,Smartphone,Electronics,West,2,21578.38,5,43156.75,40998.91
+2447,2025-08-31,Bookshelf,Furniture,South,3,4464.06,15,13392.18,11383.35
+1796,2025-08-31,Headphones,Electronics,South,3,2536.84,10,7610.53,6849.48
+2339,2025-08-31,Study Table,Furniture,South,2,7716.12,5,15432.24,14660.63
+2030,2025-09-01,Bookshelf,Furniture,East,5,4434.09,10,22170.46,19953.41
+2158,2025-09-01,Wrist Watch,Accessories,West,3,5634.92,10,16904.77,15214.29
+1766,2025-09-01,Study Table,Furniture,South,3,7663.16,15,22989.49,19541.07
+2364,2025-09-02,Running Shoes,Footwear,South,1,3169.25,15,3169.25,2693.86
+2081,2025-09-02,Study Table,Furniture,East,1,7607.31,5,7607.31,7226.94
+1717,2025-09-03,Backpack,Accessories,East,3,1850.66,0,5551.97,5551.97
+1978,2025-09-03,Office Chair,Furniture,West,2,6559.01,15,13118.03,11150.33
+2426,2025-09-03,Water Bottle,Accessories,West,1,441.22,15,441.22,375.04
+1511,2025-09-03,Office Chair,Furniture,East,1,6740.16,0,6740.16,6740.16
+1513,2025-09-03,Office Chair,Furniture,North,4,6627.16,15,26508.63,22532.34
+1442,2025-09-03,Bookshelf,Furniture,East,2,4527.22,15,9054.44,7696.27
+1568,2025-09-03,Bookshelf,Furniture,East,4,4354.94,5,17419.75,16548.76
+2077,2025-09-04,Backpack,Accessories,West,1,1750.88,0,1750.88,1750.88
+2036,2025-09-04,Bookshelf,Furniture,East,1,4554.3,5,4554.3,4326.59
+1563,2025-09-05,Smartphone,Electronics,West,1,21694.47,0,21694.47,21694.47
+2240,2025-09-05,Bluetooth Speaker,Electronics,East,1,3566.03,15,3566.03,3031.13
+1966,2025-09-05,Bookshelf,Furniture,North,2,4293.19,5,8586.38,8157.06
+2450,2025-09-06,Wrist Watch,Accessories,West,2,5591.22,10,11182.44,10064.2
+2124,2025-09-06,Office Chair,Furniture,West,5,6239.19,10,31195.95,28076.35
+1951,2025-09-06,Formal Shoes,Footwear,East,2,3931.34,15,7862.68,6683.28
+2440,2025-09-06,Backpack,Accessories,West,4,1804.8,0,7219.21,7219.21
+1607,2025-09-06,Headphones,Electronics,West,3,2423.78,5,7271.35,6907.78
+1328,2025-09-06,Office Chair,Furniture,North,2,6322.25,0,12644.51,12644.51
+1287,2025-09-06,Wrist Watch,Accessories,North,2,5468.12,0,10936.25,10936.25
+2052,2025-09-07,Study Table,Furniture,South,3,7800.78,10,23402.34,21062.11
+1121,2025-09-07,Office Chair,Furniture,South,3,6352.41,5,19057.22,18104.36
+1861,2025-09-07,Smartphone,Electronics,South,5,22852.71,5,114263.53,108550.35
+1147,2025-09-07,Office Chair,Furniture,East,1,6405.64,0,6405.64,6405.64
+1924,2025-09-07,Laptop,Electronics,North,3,53880.39,15,161641.16,137394.99
+1819,2025-09-07,Bookshelf,Furniture,East,1,4558.96,0,4558.96,4558.96
+1627,2025-09-07,Bookshelf,Furniture,South,5,4536.88,15,22684.4,19281.74
+2149,2025-09-07,Bluetooth Speaker,Electronics,East,1,3571.0,0,3571.0,3571.0
+2310,2025-09-07,Water Bottle,Accessories,South,1,447.15,0,447.15,447.15
+1759,2025-09-08,Water Bottle,Accessories,West,2,439.43,15,878.85,747.02
+1624,2025-09-08,Headphones,Electronics,West,6,2519.36,0,15116.14,15116.14
+2183,2025-09-08,Running Shoes,Footwear,East,4,3278.21,0,13112.82,13112.82
+1791,2025-09-08,Wrist Watch,Accessories,East,2,5470.36,5,10940.71,10393.67
+2374,2025-09-08,Running Shoes,Footwear,East,4,3060.16,10,12240.63,11016.57
+1609,2025-09-08,Headphones,Electronics,North,3,2395.67,0,7187.0,7187.0
+1150,2025-09-08,Backpack,Accessories,West,2,1846.47,15,3692.94,3139.0
+1247,2025-09-08,Wrist Watch,Accessories,South,2,5449.46,0,10898.93,10898.93
+1141,2025-09-08,Smartphone,Electronics,West,4,21853.75,0,87415.01,87415.01
+1688,2025-09-09,Laptop,Electronics,East,1,57599.08,0,57599.08,57599.08
+1164,2025-09-09,Smartphone,Electronics,South,2,22169.45,15,44338.89,37688.06
+1914,2025-09-09,Wrist Watch,Accessories,East,4,5527.59,0,22110.35,22110.35
+2037,2025-09-09,Headphones,Electronics,East,1,2621.1,10,2621.1,2358.99
+2485,2025-09-09,Bluetooth Speaker,Electronics,South,4,3550.68,0,14202.7,14202.7
+2243,2025-09-10,Headphones,Electronics,East,3,2595.92,0,7787.75,7787.75
+1630,2025-09-11,Study Table,Furniture,East,5,7858.29,0,39291.46,39291.46
+1207,2025-09-11,Laptop,Electronics,East,3,52944.35,10,158833.06,142949.75
+1457,2025-09-11,Headphones,Electronics,South,2,2609.15,0,5218.3,5218.3
+1867,2025-09-11,Headphones,Electronics,East,3,2393.72,5,7181.15,6822.09
+1710,2025-09-12,Laptop,Electronics,North,6,54355.01,5,326130.07,309823.57
+2400,2025-09-12,Headphones,Electronics,South,2,2414.94,0,4829.88,4829.88
+1672,2025-09-12,Formal Shoes,Footwear,West,1,4004.31,0,4004.31,4004.31
+1219,2025-09-12,Wrist Watch,Accessories,East,1,5303.71,5,5303.71,5038.52
+1414,2025-09-13,Study Table,Furniture,West,2,7997.9,0,15995.79,15995.79
+1539,2025-09-13,Running Shoes,Footwear,South,8,3246.37,0,25970.96,25970.96
+2375,2025-09-13,Backpack,Accessories,South,5,1883.69,5,9418.46,8947.54
+1871,2025-09-13,Formal Shoes,Footwear,South,4,3926.42,5,15705.7,14920.42
+1885,2025-09-13,Laptop,Electronics,West,1,55167.0,0,55167.0,55167.0
+1315,2025-09-14,Headphones,Electronics,South,5,2614.43,5,13072.15,12418.54
+2263,2025-09-14,Headphones,Electronics,East,2,2422.55,5,4845.11,4602.85
+1029,2025-09-14,Headphones,Electronics,East,4,2501.92,0,10007.68,10007.68
+1294,2025-09-14,Backpack,Accessories,South,5,1860.0,0,9300.02,9300.02
+1974,2025-09-14,Headphones,Electronics,South,3,2484.97,0,7454.92,7454.92
+2185,2025-09-14,Study Table,Furniture,East,4,8249.51,15,32998.06,28048.35
+1767,2025-09-15,Wrist Watch,Accessories,North,5,5720.25,10,28601.25,25741.12
+1894,2025-09-15,Backpack,Accessories,South,1,1834.98,0,1834.98,1834.98
+1399,2025-09-15,Water Bottle,Accessories,North,3,435.09,10,1305.27,1174.74
+2040,2025-09-15,Bookshelf,Furniture,North,3,4452.17,15,13356.52,11353.04
+1936,2025-09-15,Smartphone,Electronics,East,1,21537.64,15,21537.64,18306.99
+1415,2025-09-16,Formal Shoes,Footwear,East,5,4186.67,0,20933.37,20933.37
+1888,2025-09-16,Running Shoes,Footwear,North,4,3173.97,10,12695.89,11426.3
+1916,2025-09-16,Headphones,Electronics,West,2,2478.98,10,4957.97,4462.17
+1095,2025-09-17,Study Table,Furniture,West,5,8133.51,0,40667.57,40667.57
+1660,2025-09-17,Study Table,Furniture,West,1,8102.86,10,8102.86,7292.57
+2021,2025-09-17,Smartphone,Electronics,East,3,22128.99,10,66386.96,59748.26
+1874,2025-09-18,Backpack,Accessories,West,1,1747.23,15,1747.23,1485.15
+1197,2025-09-18,Bluetooth Speaker,Electronics,West,3,3420.7,5,10262.1,9748.99
+1479,2025-09-19,Formal Shoes,Footwear,North,1,4123.48,5,4123.48,3917.31
+1847,2025-09-19,Smartphone,Electronics,East,3,22491.84,0,67475.52,67475.52
+1841,2025-09-19,Bluetooth Speaker,Electronics,South,4,3541.19,0,14164.78,14164.78
+1288,2025-09-20,Smartphone,Electronics,East,6,21659.38,0,129956.28,129956.28
+1480,2025-09-20,Running Shoes,Footwear,West,3,3186.18,0,9558.53,9558.53
+1464,2025-09-21,Bookshelf,Furniture,South,3,4314.03,15,12942.1,11000.78
+2433,2025-09-21,Water Bottle,Accessories,South,4,443.88,0,1775.52,1775.52
+1621,2025-09-21,Water Bottle,Accessories,West,2,464.18,0,928.37,928.37
+1626,2025-09-21,Bluetooth Speaker,Electronics,West,1,3422.38,0,3422.38,3422.38
+1965,2025-09-21,Headphones,Electronics,North,4,2486.56,0,9946.22,9946.22
+1975,2025-09-21,Water Bottle,Accessories,North,5,440.14,0,2200.68,2200.68
+1972,2025-09-22,Study Table,Furniture,West,4,7901.06,0,31604.25,31604.25
+1149,2025-09-22,Office Chair,Furniture,West,1,6230.65,15,6230.65,5296.05
+2086,2025-09-22,Wrist Watch,Accessories,East,1,5669.17,15,5669.17,4818.79
+1785,2025-09-22,Bookshelf,Furniture,North,1,4644.46,10,4644.46,4180.01
+1923,2025-09-22,Bookshelf,Furniture,West,1,4506.44,10,4506.44,4055.8
+1968,2025-09-23,Bookshelf,Furniture,South,4,4449.64,5,17798.57,16908.64
+1183,2025-09-23,Water Bottle,Accessories,North,1,447.4,0,447.4,447.4
+2017,2025-09-23,Laptop,Electronics,South,3,56303.09,0,168909.27,168909.27
+1641,2025-09-23,Water Bottle,Accessories,East,4,447.53,0,1790.11,1790.11
+1395,2025-09-23,Headphones,Electronics,East,4,2451.03,0,9804.12,9804.12
+1425,2025-09-23,Formal Shoes,Footwear,North,5,3859.58,10,19297.88,17368.09
+2210,2025-09-23,Backpack,Accessories,South,3,1781.21,15,5343.63,4542.09
+1829,2025-09-24,Wrist Watch,Accessories,North,1,5513.26,5,5513.26,5237.6
+1113,2025-09-24,Formal Shoes,Footwear,West,2,4050.7,0,8101.4,8101.4
+2209,2025-09-24,Smartphone,Electronics,North,1,21893.54,0,21893.54,21893.54
+1998,2025-09-24,Laptop,Electronics,East,3,54312.66,0,162937.99,162937.99
+1773,2025-09-24,Formal Shoes,Footwear,West,2,4166.86,0,8333.73,8333.73
+2254,2025-09-24,Study Table,Furniture,East,2,8051.95,15,16103.91,13688.32
+1843,2025-09-25,Office Chair,Furniture,East,3,6407.65,5,19222.95,18261.8
+1167,2025-09-25,Running Shoes,Footwear,East,3,3184.16,5,9552.49,9074.87
+2417,2025-09-25,Formal Shoes,Footwear,West,4,4144.88,0,16579.52,16579.52
+1525,2025-09-26,Laptop,Electronics,South,2,56864.88,0,113729.75,113729.75
+2261,2025-09-26,Study Table,Furniture,South,6,7740.01,0,46440.06,46440.06
+1787,2025-09-26,Wrist Watch,Accessories,North,4,5240.92,0,20963.69,20963.69
+2238,2025-09-26,Office Chair,Furniture,South,2,6627.29,10,13254.58,11929.12
+1354,2025-09-26,Bookshelf,Furniture,South,3,4305.46,10,12916.37,11624.73
+2076,2025-09-26,Water Bottle,Accessories,East,3,456.28,0,1368.84,1368.84
+2039,2025-09-27,Running Shoes,Footwear,South,3,3193.06,10,9579.19,8621.27
+1391,2025-09-27,Running Shoes,Footwear,South,3,3286.13,10,9858.4,8872.56
+1259,2025-09-27,Smartphone,Electronics,West,3,22540.46,5,67621.39,64240.32
+1915,2025-09-27,Office Chair,Furniture,South,2,6797.04,10,13594.08,12234.67
+2130,2025-09-28,Laptop,Electronics,South,6,56288.65,0,337731.91,337731.91
+1656,2025-09-28,Laptop,Electronics,North,3,57677.85,0,173033.56,173033.56
+1540,2025-09-28,Laptop,Electronics,West,3,53513.72,15,160541.15,136459.98
+1489,2025-09-28,Headphones,Electronics,South,3,2556.96,0,7670.89,7670.89
+1475,2025-09-28,Bluetooth Speaker,Electronics,South,1,3451.62,10,3451.62,3106.46
+1816,2025-09-29,Study Table,Furniture,North,3,7930.49,0,23791.46,23791.46
+2422,2025-09-29,Running Shoes,Footwear,South,3,3193.37,15,9580.1,8143.09
+1283,2025-09-29,Office Chair,Furniture,East,2,6419.53,5,12839.05,12197.1
+1646,2025-09-29,Wrist Watch,Accessories,North,4,5229.66,15,20918.64,17780.84
+1491,2025-09-30,Running Shoes,Footwear,West,6,3303.48,0,19820.85,19820.85
+2132,2025-09-30,Running Shoes,Footwear,North,4,3100.63,10,12402.51,11162.26
+2338,2025-09-30,Office Chair,Furniture,West,2,6421.87,15,12843.74,10917.18
+1990,2025-09-30,Backpack,Accessories,West,3,1845.43,0,5536.29,5536.29
+1629,2025-10-01,Running Shoes,Footwear,North,2,3109.71,5,6219.41,5908.44
+2137,2025-10-01,Wrist Watch,Accessories,East,4,5468.66,0,21874.63,21874.63
+2496,2025-10-01,Wrist Watch,Accessories,South,2,5418.4,0,10836.79,10836.79
+1455,2025-10-01,Bluetooth Speaker,Electronics,North,4,3578.09,0,14312.36,14312.36
+1765,2025-10-02,Water Bottle,Accessories,North,2,466.51,5,933.02,886.37
+1009,2025-10-02,Smartphone,Electronics,South,2,23040.85,5,46081.71,43777.62
+1596,2025-10-02,Headphones,Electronics,West,7,2466.45,0,17265.14,17265.14
+2253,2025-10-02,Bookshelf,Furniture,South,4,4483.11,5,17932.45,17035.83
+1065,2025-10-03,Office Chair,Furniture,East,2,6503.83,0,13007.65,13007.65
+1926,2025-10-03,Backpack,Accessories,North,2,1711.32,0,3422.64,3422.64
+1129,2025-10-04,Laptop,Electronics,North,9,57749.49,0,519745.44,519745.44
+2398,2025-10-04,Backpack,Accessories,North,7,1749.47,15,12246.29,10409.35
+1037,2025-10-04,Bluetooth Speaker,Electronics,East,5,3566.45,15,17832.27,15157.43
+2365,2025-10-04,Office Chair,Furniture,West,8,6177.15,15,49417.2,42004.62
+1613,2025-10-05,Laptop,Electronics,North,4,56430.02,5,225720.09,214434.09
+2117,2025-10-05,Bookshelf,Furniture,West,2,4479.34,15,8958.67,7614.87
+2494,2025-10-06,Bookshelf,Furniture,East,4,4667.6,15,18670.4,15869.84
+1578,2025-10-06,Laptop,Electronics,South,4,56598.97,0,226395.86,226395.86
+1067,2025-10-06,Bluetooth Speaker,Electronics,South,4,3430.88,15,13723.52,11664.99
+2096,2025-10-06,Formal Shoes,Footwear,West,2,3872.64,0,7745.28,7745.28
+1542,2025-10-06,Wrist Watch,Accessories,East,7,5586.96,0,39108.72,39108.72
+1076,2025-10-07,Laptop,Electronics,North,5,56840.27,10,284201.36,255781.22
+1684,2025-10-07,Office Chair,Furniture,South,5,6272.87,5,31364.34,29796.12
+1749,2025-10-08,Smartphone,Electronics,West,8,21643.49,10,173147.93,155833.14
+1879,2025-10-08,Backpack,Accessories,South,1,1777.3,0,1777.3,1777.3
+1631,2025-10-08,Wrist Watch,Accessories,East,5,5296.83,5,26484.13,25159.92
+1111,2025-10-08,Formal Shoes,Footwear,West,4,4158.88,15,16635.53,14140.2
+2138,2025-10-09,Bookshelf,Furniture,West,1,4655.18,5,4655.18,4422.42
+1869,2025-10-09,Water Bottle,Accessories,South,8,444.54,0,3556.31,3556.31
+2018,2025-10-09,Study Table,Furniture,East,5,8180.91,10,40904.55,36814.1
+1050,2025-10-09,Smartphone,Electronics,South,1,21011.29,10,21011.29,18910.16
+1947,2025-10-09,Formal Shoes,Footwear,East,7,4057.87,0,28405.09,28405.09
+1452,2025-10-09,Headphones,Electronics,West,9,2476.73,5,22290.54,21176.01
+1421,2025-10-09,Study Table,Furniture,South,2,8260.25,10,16520.5,14868.45
+1385,2025-10-09,Backpack,Accessories,North,8,1762.27,0,14098.12,14098.12
+1192,2025-10-09,Headphones,Electronics,West,4,2606.92,5,10427.67,9906.29
+1203,2025-10-10,Backpack,Accessories,North,4,1777.9,0,7111.59,7111.59
+1957,2025-10-10,Smartphone,Electronics,South,1,21286.69,10,21286.69,19158.02
+1171,2025-10-10,Smartphone,Electronics,West,5,21244.37,5,106221.86,100910.77
+1010,2025-10-10,Study Table,Furniture,East,5,8263.52,10,41317.62,37185.86
+1273,2025-10-12,Laptop,Electronics,East,2,55475.56,10,110951.12,99856.01
+2255,2025-10-12,Backpack,Accessories,East,7,1713.37,10,11993.59,10794.23
+1703,2025-10-12,Bluetooth Speaker,Electronics,West,2,3517.54,0,7035.08,7035.08
+2479,2025-10-12,Formal Shoes,Footwear,North,2,4084.1,0,8168.2,8168.2
+1605,2025-10-12,Headphones,Electronics,North,4,2497.41,0,9989.64,9989.64
+2211,2025-10-13,Running Shoes,Footwear,South,5,3205.16,15,16025.8,13621.93
+1440,2025-10-13,Study Table,Furniture,East,2,7779.89,0,15559.79,15559.79
+1811,2025-10-14,Headphones,Electronics,South,4,2611.73,0,10446.92,10446.92
+1591,2025-10-14,Running Shoes,Footwear,West,1,3346.71,0,3346.71,3346.71
+2436,2025-10-15,Bluetooth Speaker,Electronics,East,5,3595.75,0,17978.76,17978.76
+1919,2025-10-15,Water Bottle,Accessories,East,7,427.9,15,2995.27,2545.98
+1075,2025-10-15,Laptop,Electronics,North,2,52865.31,15,105730.61,89871.02
+1801,2025-10-15,Water Bottle,Accessories,East,4,454.22,0,1816.88,1816.88
+1725,2025-10-16,Office Chair,Furniture,East,4,6718.85,5,26875.41,25531.64
+2325,2025-10-16,Study Table,Furniture,North,1,7649.13,5,7649.13,7266.67
+1401,2025-10-16,Laptop,Electronics,South,1,56788.8,0,56788.8,56788.8
+2462,2025-10-17,Bluetooth Speaker,Electronics,East,2,3642.41,5,7284.82,6920.58
+1139,2025-10-17,Laptop,Electronics,East,2,54159.62,5,108319.24,102903.28
+2222,2025-10-17,Water Bottle,Accessories,North,2,466.32,0,932.64,932.64
+1535,2025-10-17,Office Chair,Furniture,East,7,6818.65,0,47730.56,47730.56
+2316,2025-10-18,Formal Shoes,Footwear,West,2,4081.95,0,8163.91,8163.91
+1673,2025-10-18,Headphones,Electronics,South,5,2466.92,0,12334.61,12334.61
+1019,2025-10-18,Bluetooth Speaker,Electronics,West,2,3435.14,15,6870.27,5839.73
+1521,2025-10-19,Office Chair,Furniture,East,2,6499.55,15,12999.09,11049.23
+2133,2025-10-19,Water Bottle,Accessories,West,2,470.14,10,940.28,846.25
+2250,2025-10-19,Wrist Watch,Accessories,North,8,5753.06,0,46024.5,46024.5
+2427,2025-10-20,Bluetooth Speaker,Electronics,West,2,3529.28,5,7058.56,6705.63
+1560,2025-10-20,Backpack,Accessories,North,5,1740.52,5,8702.62,8267.49
+1403,2025-10-20,Running Shoes,Footwear,West,5,3237.79,0,16188.97,16188.97
+1353,2025-10-20,Running Shoes,Footwear,South,4,3099.94,15,12399.76,10539.8
+2420,2025-10-21,Laptop,Electronics,South,7,54547.75,0,381834.22,381834.22
+1674,2025-10-21,Water Bottle,Accessories,South,5,460.03,0,2300.13,2300.13
+1612,2025-10-21,Smartphone,Electronics,East,1,21489.36,10,21489.36,19340.42
+2326,2025-10-21,Laptop,Electronics,South,2,55859.76,0,111719.52,111719.52
+1119,2025-10-22,Running Shoes,Footwear,East,1,3192.63,0,3192.63,3192.63
+1932,2025-10-22,Office Chair,Furniture,West,5,6767.14,5,33835.71,32143.92
+1136,2025-10-22,Water Bottle,Accessories,West,4,468.36,5,1873.44,1779.77
+2048,2025-10-22,Water Bottle,Accessories,East,5,437.79,0,2188.93,2188.93
+1498,2025-10-22,Bookshelf,Furniture,East,5,4534.86,15,22674.32,19273.17
+1011,2025-10-23,Office Chair,Furniture,North,2,6632.97,0,13265.94,13265.94
+1276,2025-10-23,Backpack,Accessories,West,1,1748.29,15,1748.29,1486.05
+2057,2025-10-23,Wrist Watch,Accessories,North,4,5582.43,10,22329.7,20096.73
+2416,2025-10-23,Backpack,Accessories,West,1,1863.9,0,1863.9,1863.9
+2314,2025-10-23,Formal Shoes,Footwear,East,5,4138.72,0,20693.61,20693.61
+2487,2025-10-25,Formal Shoes,Footwear,West,5,4026.23,0,20131.15,20131.15
+1960,2025-10-25,Wrist Watch,Accessories,North,2,5447.82,10,10895.65,9806.08
+1691,2025-10-25,Smartphone,Electronics,West,5,22011.94,15,110059.71,93550.75
+1089,2025-10-25,Study Table,Furniture,West,2,7630.61,10,15261.21,13735.09
+2043,2025-10-25,Smartphone,Electronics,East,4,21615.96,10,86463.84,77817.46
+1577,2025-10-26,Running Shoes,Footwear,West,1,3211.0,15,3211.0,2729.35
+2301,2025-10-26,Laptop,Electronics,West,4,55613.2,10,222452.8,200207.52
+1985,2025-10-26,Headphones,Electronics,East,5,2530.8,10,12654.01,11388.61
+1432,2025-10-26,Formal Shoes,Footwear,West,5,3868.2,15,19341.02,16439.87
+1706,2025-10-26,Wrist Watch,Accessories,South,5,5367.35,0,26836.76,26836.76
+1022,2025-10-26,Running Shoes,Footwear,West,1,3155.84,0,3155.84,3155.84
+1800,2025-10-27,Smartphone,Electronics,East,2,20916.16,15,41832.33,35557.48
+1184,2025-10-27,Running Shoes,Footwear,South,2,3243.13,5,6486.26,6161.95
+1720,2025-10-27,Office Chair,Furniture,North,1,6808.09,0,6808.09,6808.09
+1886,2025-10-27,Formal Shoes,Footwear,North,2,4169.75,0,8339.5,8339.5
+2409,2025-10-27,Formal Shoes,Footwear,North,5,3821.74,5,19108.68,18153.25
+2105,2025-10-27,Smartphone,Electronics,South,5,21770.78,0,108853.89,108853.89
+1239,2025-10-27,Running Shoes,Footwear,South,7,3303.17,0,23122.21,23122.21
+1935,2025-10-27,Laptop,Electronics,East,7,56104.85,0,392733.96,392733.96
+1246,2025-10-28,Bluetooth Speaker,Electronics,South,4,3579.31,5,14317.24,13601.38
+1222,2025-10-28,Study Table,Furniture,East,2,8111.15,5,16222.3,15411.18
+2025,2025-10-28,Laptop,Electronics,South,7,54900.84,0,384305.85,384305.85
+1764,2025-10-29,Office Chair,Furniture,West,5,6534.84,5,32674.21,31040.5
+1617,2025-10-29,Bluetooth Speaker,Electronics,West,8,3447.72,15,27581.77,23444.5
+1907,2025-10-29,Backpack,Accessories,North,2,1842.92,0,3685.84,3685.84
+1040,2025-10-29,Backpack,Accessories,South,2,1751.42,0,3502.84,3502.84
+1005,2025-10-29,Study Table,Furniture,North,4,8247.54,0,32990.18,32990.18
+1168,2025-10-29,Running Shoes,Footwear,South,2,3137.72,10,6275.44,5647.9
+1002,2025-10-30,Running Shoes,Footwear,North,4,3050.17,0,12200.68,12200.68
+1724,2025-10-30,Laptop,Electronics,North,4,56118.99,0,224475.96,224475.96
+2330,2025-10-30,Bluetooth Speaker,Electronics,East,1,3377.9,5,3377.9,3209.01
+1594,2025-10-31,Running Shoes,Footwear,North,2,3164.43,15,6328.85,5379.52
+1144,2025-10-31,Study Table,Furniture,South,7,7857.84,0,55004.91,55004.91
+1427,2025-10-31,Bookshelf,Furniture,West,5,4503.29,10,22516.46,20264.81
+2156,2025-11-01,Wrist Watch,Accessories,West,4,5502.6,0,22010.4,22010.4
+1177,2025-11-01,Bluetooth Speaker,Electronics,West,7,3613.48,0,25294.39,25294.39
+1058,2025-11-01,Smartphone,Electronics,West,2,22385.47,0,44770.94,44770.94
+1835,2025-11-01,Laptop,Electronics,South,5,55890.83,15,279454.17,237536.04
+1324,2025-11-01,Bluetooth Speaker,Electronics,West,7,3653.3,0,25573.11,25573.11
+1564,2025-11-01,Wrist Watch,Accessories,North,4,5332.55,0,21330.21,21330.21
+2165,2025-11-01,Water Bottle,Accessories,North,2,428.59,0,857.18,857.18
+2082,2025-11-02,Office Chair,Furniture,East,7,6692.9,10,46850.29,42165.26
+2395,2025-11-02,Headphones,Electronics,South,2,2554.3,10,5108.6,4597.74
+1331,2025-11-02,Running Shoes,Footwear,North,1,3089.36,0,3089.36,3089.36
+1558,2025-11-02,Wrist Watch,Accessories,South,5,5656.44,5,28282.21,26868.1
+1598,2025-11-02,Running Shoes,Footwear,South,2,3235.62,10,6471.24,5824.12
+1025,2025-11-02,Formal Shoes,Footwear,South,4,4011.65,10,16046.58,14441.92
+2350,2025-11-03,Water Bottle,Accessories,South,1,432.98,0,432.98,432.98
+1199,2025-11-03,Backpack,Accessories,South,2,1844.33,0,3688.67,3688.67
+1982,2025-11-03,Wrist Watch,Accessories,East,9,5575.69,15,50181.23,42654.05
+1180,2025-11-03,Laptop,Electronics,East,2,57141.83,15,114283.65,97141.1
+2294,2025-11-03,Smartphone,Electronics,West,9,22408.12,10,201673.07,181505.76
+1495,2025-11-03,Water Bottle,Accessories,North,2,459.15,0,918.3,918.3
+1032,2025-11-03,Bookshelf,Furniture,East,9,4494.87,0,40453.85,40453.85
+1805,2025-11-04,Running Shoes,Footwear,North,1,3251.37,15,3251.37,2763.66
+1727,2025-11-05,Office Chair,Furniture,South,1,6187.95,5,6187.95,5878.55
+1305,2025-11-05,Headphones,Electronics,South,4,2565.05,15,10260.22,8721.19
+2415,2025-11-06,Headphones,Electronics,North,5,2572.39,15,12861.93,10932.64
+1548,2025-11-06,Wrist Watch,Accessories,East,5,5750.17,5,28750.86,27313.32
+1181,2025-11-06,Study Table,Furniture,South,4,7620.69,0,30482.77,30482.77
+2190,2025-11-06,Bookshelf,Furniture,North,7,4477.13,0,31339.88,31339.88
+2351,2025-11-06,Headphones,Electronics,North,2,2468.99,15,4937.98,4197.28
+1751,2025-11-07,Running Shoes,Footwear,East,7,3090.27,0,21631.91,21631.91
+2199,2025-11-07,Wrist Watch,Accessories,North,2,5561.8,10,11123.6,10011.24
+1134,2025-11-07,Wrist Watch,Accessories,South,1,5755.05,15,5755.05,4891.79
+1937,2025-11-07,Smartphone,Electronics,West,7,21519.34,5,150635.37,143103.6
+1228,2025-11-07,Bookshelf,Furniture,East,2,4373.55,0,8747.1,8747.1
+1227,2025-11-07,Bluetooth Speaker,Electronics,North,1,3498.85,0,3498.85,3498.85
+1015,2025-11-08,Water Bottle,Accessories,North,5,435.2,15,2176.01,1849.61
+1279,2025-11-08,Water Bottle,Accessories,South,5,464.83,0,2324.13,2324.13
+2227,2025-11-08,Formal Shoes,Footwear,West,4,3895.15,10,15580.61,14022.55
+1169,2025-11-09,Bluetooth Speaker,Electronics,North,5,3359.73,0,16798.66,16798.66
+1241,2025-11-09,Office Chair,Furniture,West,5,6595.97,15,32979.87,28032.89
+1439,2025-11-09,Formal Shoes,Footwear,East,1,3876.91,0,3876.91,3876.91
+1666,2025-11-10,Wrist Watch,Accessories,North,7,5255.27,15,36786.86,31268.83
+2045,2025-11-10,Bookshelf,Furniture,West,2,4439.67,5,8879.33,8435.36
+2121,2025-11-10,Study Table,Furniture,East,5,7858.08,15,39290.4,33396.84
+2321,2025-11-10,Laptop,Electronics,South,2,57219.72,10,114439.44,102995.5
+1372,2025-11-11,Running Shoes,Footwear,South,9,3127.86,0,28150.72,28150.72
+2014,2025-11-11,Headphones,Electronics,North,2,2543.51,0,5087.01,5087.01
+2035,2025-11-11,Laptop,Electronics,South,5,56453.34,10,282266.72,254040.05
+1261,2025-11-11,Laptop,Electronics,East,4,56249.84,15,224999.35,191249.45
+1471,2025-11-11,Office Chair,Furniture,West,4,6317.43,0,25269.73,25269.73
+1143,2025-11-12,Backpack,Accessories,West,4,1849.44,5,7397.74,7027.85
+2278,2025-11-12,Bookshelf,Furniture,South,5,4415.6,0,22077.99,22077.99
+1552,2025-11-13,Study Table,Furniture,South,1,8238.44,15,8238.44,7002.67
+2465,2025-11-13,Office Chair,Furniture,East,5,6464.88,0,32324.41,32324.41
+1213,2025-11-13,Smartphone,Electronics,East,5,21416.49,15,107082.47,91020.1
+1060,2025-11-14,Smartphone,Electronics,East,4,21822.29,10,87289.18,78560.26
+1840,2025-11-15,Wrist Watch,Accessories,South,1,5610.4,5,5610.4,5329.88
+2173,2025-11-15,Bluetooth Speaker,Electronics,South,8,3672.31,15,29378.45,24971.68
+1094,2025-11-16,Bookshelf,Furniture,East,7,4573.52,0,32014.67,32014.67
+2312,2025-11-16,Headphones,Electronics,West,5,2488.6,5,12442.99,11820.84
+1191,2025-11-17,Formal Shoes,Footwear,East,5,4104.0,0,20519.98,20519.98
+1501,2025-11-17,Water Bottle,Accessories,South,4,446.72,5,1786.9,1697.56
+2071,2025-11-17,Headphones,Electronics,South,4,2407.82,0,9631.28,9631.28
+1959,2025-11-17,Smartphone,Electronics,South,2,22500.34,0,45000.67,45000.67
+2305,2025-11-17,Bookshelf,Furniture,West,5,4595.3,5,22976.49,21827.67
+2493,2025-11-18,Headphones,Electronics,North,1,2566.17,10,2566.17,2309.55
+1230,2025-11-18,Smartphone,Electronics,South,5,22887.49,15,114437.44,97271.82
+1404,2025-11-18,Backpack,Accessories,West,8,1762.14,0,14097.13,14097.13
+2396,2025-11-18,Study Table,Furniture,North,5,7878.28,0,39391.41,39391.41
+1308,2025-11-18,Bookshelf,Furniture,West,5,4342.93,0,21714.65,21714.65
+1592,2025-11-19,Headphones,Electronics,West,2,2421.6,15,4843.19,4116.71
+1716,2025-11-19,Backpack,Accessories,East,1,1853.07,5,1853.07,1760.42
+2075,2025-11-20,Bluetooth Speaker,Electronics,West,5,3547.55,10,17737.74,15963.97
+1351,2025-11-20,Backpack,Accessories,North,5,1813.51,15,9067.54,7707.41
+2372,2025-11-20,Formal Shoes,Footwear,South,2,4094.13,0,8188.26,8188.26
+2060,2025-11-20,Headphones,Electronics,East,2,2592.06,15,5184.13,4406.51
+1820,2025-11-21,Laptop,Electronics,North,4,52275.92,0,209103.7,209103.7
+1940,2025-11-21,Headphones,Electronics,East,2,2449.51,15,4899.03,4164.18
+2104,2025-11-21,Running Shoes,Footwear,East,4,3143.84,0,12575.38,12575.38
+2153,2025-11-21,Water Bottle,Accessories,South,2,444.71,0,889.42,889.42
+1790,2025-11-22,Smartphone,Electronics,East,1,22398.58,0,22398.58,22398.58
+2197,2025-11-23,Bluetooth Speaker,Electronics,South,4,3420.83,0,13683.31,13683.31
+1161,2025-11-23,Formal Shoes,Footwear,East,5,3841.04,0,19205.18,19205.18
+2089,2025-11-23,Formal Shoes,Footwear,West,4,4047.09,0,16188.37,16188.37
+1450,2025-11-23,Office Chair,Furniture,East,2,6209.12,5,12418.24,11797.33
+2128,2025-11-24,Laptop,Electronics,West,5,54235.09,15,271175.47,230499.15
+1000,2025-11-24,Smartphone,Electronics,North,5,20955.02,0,104775.12,104775.12
+1803,2025-11-24,Bookshelf,Furniture,East,2,4662.67,0,9325.34,9325.34
+1030,2025-11-24,Backpack,Accessories,East,4,1819.61,0,7278.46,7278.46
+1733,2025-11-24,Formal Shoes,Footwear,East,4,4059.67,0,16238.69,16238.69
+1738,2025-11-24,Wrist Watch,Accessories,North,2,5282.26,5,10564.52,10036.29
+1834,2025-11-24,Study Table,Furniture,South,1,8217.0,10,8217.0,7395.3
+1338,2025-11-25,Formal Shoes,Footwear,South,8,4149.65,10,33197.17,29877.45
+1027,2025-11-25,Bookshelf,Furniture,North,1,4325.2,5,4325.2,4108.94
+2336,2025-11-25,Study Table,Furniture,South,4,8204.39,0,32817.55,32817.55
+1125,2025-11-26,Running Shoes,Footwear,North,2,3083.42,5,6166.85,5858.51
+1848,2025-11-26,Office Chair,Furniture,East,2,6471.89,0,12943.78,12943.78
+1325,2025-11-26,Bookshelf,Furniture,South,1,4640.93,15,4640.93,3944.79
+1312,2025-11-27,Smartphone,Electronics,West,5,22253.02,10,111265.09,100138.58
+2401,2025-11-27,Bookshelf,Furniture,East,4,4403.28,5,17613.12,16732.46
+1326,2025-11-27,Water Bottle,Accessories,South,2,446.55,0,893.11,893.11
+1151,2025-11-27,Bluetooth Speaker,Electronics,South,4,3496.79,0,13987.15,13987.15
+1929,2025-11-28,Smartphone,Electronics,South,5,22543.16,0,112715.8,112715.8
+2461,2025-11-28,Bluetooth Speaker,Electronics,North,1,3428.44,0,3428.44,3428.44
+1580,2025-11-28,Wrist Watch,Accessories,West,1,5249.36,15,5249.36,4461.96
+1713,2025-11-28,Study Table,Furniture,West,5,7999.11,10,39995.57,35996.01
+1902,2025-11-28,Backpack,Accessories,East,7,1780.0,10,12460.0,11214.0
+1130,2025-11-29,Smartphone,Electronics,South,11,22618.71,15,248805.84,211484.96
+1004,2025-11-29,Bluetooth Speaker,Electronics,West,2,3515.73,0,7031.46,7031.46
+1211,2025-11-29,Smartphone,Electronics,West,4,22773.88,15,91095.53,77431.2
+1453,2025-11-30,Office Chair,Furniture,East,1,6666.34,0,6666.34,6666.34
+1795,2025-11-30,Running Shoes,Footwear,South,9,3204.25,15,28838.25,24512.51
+2161,2025-11-30,Wrist Watch,Accessories,North,7,5332.85,10,37329.98,33596.98
+1962,2025-12-01,Headphones,Electronics,East,1,2466.45,0,2466.45,2466.45
+2063,2025-12-01,Study Table,Furniture,West,5,8168.35,10,40841.73,36757.56
+1488,2025-12-01,Bookshelf,Furniture,West,2,4328.38,10,8656.77,7791.09
+2191,2025-12-01,Headphones,Electronics,North,2,2520.26,15,5040.52,4284.44
+2484,2025-12-01,Water Bottle,Accessories,North,4,467.67,5,1870.68,1777.15
+1468,2025-12-01,Bookshelf,Furniture,South,2,4586.75,0,9173.49,9173.49
+1971,2025-12-01,Running Shoes,Footwear,South,2,3156.89,15,6313.79,5366.72
+2015,2025-12-02,Laptop,Electronics,East,1,57616.05,0,57616.05,57616.05
+1431,2025-12-02,Wrist Watch,Accessories,South,1,5542.7,15,5542.7,4711.3
+1106,2025-12-02,Bluetooth Speaker,Electronics,West,2,3326.94,0,6653.88,6653.88
+2343,2025-12-02,Wrist Watch,Accessories,North,2,5440.13,15,10880.27,9248.23
+1877,2025-12-03,Bookshelf,Furniture,South,5,4597.16,0,22985.81,22985.81
+2125,2025-12-03,Formal Shoes,Footwear,East,1,4010.33,15,4010.33,3408.78
+1721,2025-12-03,Office Chair,Furniture,South,2,6348.24,15,12696.49,10792.02
+1991,2025-12-04,Headphones,Electronics,South,4,2600.5,10,10401.98,9361.78
+1529,2025-12-04,Formal Shoes,Footwear,West,4,3806.29,10,15225.17,13702.65
+1878,2025-12-04,Office Chair,Furniture,East,1,6176.43,0,6176.43,6176.43
+1753,2025-12-05,Study Table,Furniture,South,4,7837.92,0,31351.68,31351.68
+1330,2025-12-05,Bookshelf,Furniture,North,1,4669.38,10,4669.38,4202.44
+2353,2025-12-05,Smartphone,Electronics,West,7,22305.32,0,156137.22,156137.22
+1756,2025-12-05,Water Bottle,Accessories,South,4,454.51,0,1818.04,1818.04
+1437,2025-12-06,Formal Shoes,Footwear,North,2,4010.19,0,8020.38,8020.38
+1153,2025-12-06,Wrist Watch,Accessories,East,1,5427.96,10,5427.96,4885.16
+1187,2025-12-06,Running Shoes,Footwear,South,4,3300.34,10,13201.36,11881.22
+1865,2025-12-06,Water Bottle,Accessories,South,4,456.36,0,1825.45,1825.45
+1097,2025-12-07,Running Shoes,Footwear,East,1,3256.74,0,3256.74,3256.74
+2457,2025-12-07,Bookshelf,Furniture,East,7,4715.11,0,33005.77,33005.77
+1068,2025-12-08,Backpack,Accessories,South,7,1763.89,15,12347.22,10495.14
+2470,2025-12-08,Bookshelf,Furniture,West,5,4453.9,15,22269.51,18929.08
+1043,2025-12-09,Formal Shoes,Footwear,West,7,3885.69,0,27199.86,27199.86
+1863,2025-12-09,Bookshelf,Furniture,South,5,4508.59,15,22542.97,19161.52
+1082,2025-12-09,Bluetooth Speaker,Electronics,North,1,3608.76,0,3608.76,3608.76
+1927,2025-12-10,Water Bottle,Accessories,West,2,462.31,15,924.62,785.93
+1948,2025-12-10,Smartphone,Electronics,West,1,21451.51,0,21451.51,21451.51
+1809,2025-12-10,Bookshelf,Furniture,North,8,4503.29,0,36026.33,36026.33
+1373,2025-12-10,Water Bottle,Accessories,North,7,445.78,10,3120.46,2808.41
+1274,2025-12-10,Smartphone,Electronics,West,2,21803.78,15,43607.56,37066.43
+1600,2025-12-11,Bluetooth Speaker,Electronics,South,4,3605.21,10,14420.86,12978.77
+1893,2025-12-11,Headphones,Electronics,North,2,2620.33,15,5240.67,4454.57
+2346,2025-12-11,Laptop,Electronics,West,9,56824.29,0,511418.63,511418.63
+1481,2025-12-11,Study Table,Furniture,East,4,8178.62,5,32714.5,31078.77
+2344,2025-12-11,Wrist Watch,Accessories,East,1,5648.77,10,5648.77,5083.89
+2029,2025-12-11,Bluetooth Speaker,Electronics,North,5,3612.38,0,18061.88,18061.88
+1601,2025-12-11,Headphones,Electronics,East,1,2453.3,0,2453.3,2453.3
+1182,2025-12-11,Study Table,Furniture,West,2,8061.0,0,16122.0,16122.0
+1896,2025-12-12,Bluetooth Speaker,Electronics,East,2,3637.85,10,7275.71,6548.14
+1286,2025-12-12,Smartphone,Electronics,West,4,21498.63,15,85994.51,73095.33
+1240,2025-12-12,Office Chair,Furniture,East,4,6481.46,10,25925.84,23333.26
+1545,2025-12-13,Backpack,Accessories,North,4,1769.71,15,7078.85,6017.02
+1221,2025-12-13,Backpack,Accessories,East,5,1738.44,5,8692.18,8257.57
+2468,2025-12-13,Water Bottle,Accessories,West,1,470.59,10,470.59,423.53
+2345,2025-12-13,Bluetooth Speaker,Electronics,South,7,3672.63,0,25708.38,25708.38
+1229,2025-12-14,Bluetooth Speaker,Electronics,North,2,3593.61,15,7187.23,6109.15
+1377,2025-12-14,Formal Shoes,Footwear,West,7,4179.53,0,29256.71,29256.71
+1992,2025-12-14,Water Bottle,Accessories,East,4,446.92,5,1787.67,1698.29
+2378,2025-12-14,Backpack,Accessories,North,4,1736.81,10,6947.25,6252.53
+2464,2025-12-14,Backpack,Accessories,West,1,1731.04,0,1731.04,1731.04
+1289,2025-12-14,Water Bottle,Accessories,East,1,454.19,10,454.19,408.77
+1393,2025-12-15,Backpack,Accessories,North,4,1772.01,10,7088.05,6379.24
+1307,2025-12-15,Wrist Watch,Accessories,East,1,5578.65,10,5578.65,5020.78
+1478,2025-12-15,Office Chair,Furniture,South,7,6641.0,5,46486.98,44162.63
+2001,2025-12-15,Running Shoes,Footwear,West,2,3281.59,5,6563.18,6235.02
+1026,2025-12-15,Bluetooth Speaker,Electronics,East,7,3365.09,10,23555.65,21200.09
+1024,2025-12-15,Running Shoes,Footwear,West,4,3230.85,5,12923.4,12277.23
+2299,2025-12-15,Bookshelf,Furniture,East,1,4409.88,15,4409.88,3748.4
+1384,2025-12-16,Bookshelf,Furniture,South,4,4575.53,15,18302.11,15556.79
+1572,2025-12-16,Backpack,Accessories,West,5,1714.84,15,8574.22,7288.09
+1632,2025-12-16,Laptop,Electronics,West,5,52502.69,15,262513.43,223136.42
+2367,2025-12-16,Study Table,Furniture,South,4,7920.49,15,31681.97,26929.67
+1017,2025-12-17,Bookshelf,Furniture,North,2,4654.28,0,9308.57,9308.57
+2184,2025-12-17,Bookshelf,Furniture,North,1,4434.92,0,4434.92,4434.92
+2432,2025-12-17,Smartphone,Electronics,South,1,22265.0,0,22265.0,22265.0
+2163,2025-12-17,Wrist Watch,Accessories,West,5,5274.28,15,26371.39,22415.68
+1802,2025-12-17,Smartphone,Electronics,East,2,21959.82,0,43919.65,43919.65
+1536,2025-12-17,Smartphone,Electronics,South,2,22338.22,15,44676.44,37974.97
+1860,2025-12-17,Bluetooth Speaker,Electronics,West,2,3665.71,0,7331.41,7331.41
+2168,2025-12-17,Bookshelf,Furniture,South,2,4345.2,15,8690.39,7386.83
+2320,2025-12-17,Water Bottle,Accessories,East,1,451.76,10,451.76,406.58
+1359,2025-12-17,Formal Shoes,Footwear,North,1,4192.33,5,4192.33,3982.71
+1174,2025-12-18,Office Chair,Furniture,North,1,6775.54,15,6775.54,5759.21
+2108,2025-12-18,Wrist Watch,Accessories,South,2,5411.13,15,10822.26,9198.92
+1271,2025-12-18,Formal Shoes,Footwear,South,9,3826.85,0,34441.68,34441.68
+1406,2025-12-19,Laptop,Electronics,West,1,53119.44,5,53119.44,50463.47
+2463,2025-12-19,Smartphone,Electronics,North,5,22509.61,0,112548.05,112548.05
+1635,2025-12-19,Headphones,Electronics,North,2,2595.54,0,5191.07,5191.07
+1430,2025-12-19,Water Bottle,Accessories,East,1,428.7,5,428.7,407.26
+1172,2025-12-19,Wrist Watch,Accessories,North,1,5483.45,0,5483.45,5483.45
+1546,2025-12-19,Bluetooth Speaker,Electronics,East,1,3352.45,15,3352.45,2849.58
+2042,2025-12-19,Laptop,Electronics,West,2,52315.01,0,104630.02,104630.02
+2206,2025-12-19,Bookshelf,Furniture,West,4,4665.05,0,18660.19,18660.19
+2317,2025-12-20,Smartphone,Electronics,East,11,21212.59,15,233338.52,198337.74
+1248,2025-12-20,Bookshelf,Furniture,North,2,4372.77,5,8745.54,8308.26
+1299,2025-12-20,Bookshelf,Furniture,North,1,4314.66,0,4314.66,4314.66
+1900,2025-12-20,Study Table,Furniture,South,8,7763.2,10,62105.61,55895.05
+2214,2025-12-20,Backpack,Accessories,West,4,1872.66,5,7490.65,7116.12
+1652,2025-12-20,Laptop,Electronics,East,5,56913.41,15,284567.03,241881.98
+1371,2025-12-20,Formal Shoes,Footwear,East,4,3940.62,0,15762.48,15762.48
+1470,2025-12-20,Smartphone,Electronics,East,5,22305.16,0,111525.82,111525.82
+2354,2025-12-21,Water Bottle,Accessories,East,1,462.14,0,462.14,462.14
+2424,2025-12-21,Bluetooth Speaker,Electronics,North,5,3467.32,0,17336.58,17336.58
+1903,2025-12-21,Water Bottle,Accessories,West,2,429.61,5,859.23,816.27
+2023,2025-12-22,Formal Shoes,Footwear,West,5,4186.42,10,20932.11,18838.9
+1952,2025-12-22,Wrist Watch,Accessories,East,4,5308.82,10,21235.27,19111.74
+2488,2025-12-22,Smartphone,Electronics,South,4,21721.04,15,86884.18,73851.55
+1382,2025-12-22,Formal Shoes,Footwear,South,5,3880.07,0,19400.36,19400.36
+1503,2025-12-23,Running Shoes,Footwear,West,4,3170.64,0,12682.57,12682.57
+1096,2025-12-23,Study Table,Furniture,West,1,8043.53,0,8043.53,8043.53
+1105,2025-12-23,Running Shoes,Footwear,North,1,3198.2,0,3198.2,3198.2
+2445,2025-12-23,Headphones,Electronics,South,2,2499.08,0,4998.16,4998.16
+1006,2025-12-24,Running Shoes,Footwear,North,2,3148.88,0,6297.76,6297.76
+1204,2025-12-24,Office Chair,Furniture,West,4,6546.67,0,26186.67,26186.67
+2028,2025-12-25,Study Table,Furniture,West,2,7798.61,0,15597.21,15597.21
+1690,2025-12-25,Bookshelf,Furniture,South,1,4481.31,15,4481.31,3809.11
+1694,2025-12-25,Bluetooth Speaker,Electronics,East,4,3439.19,5,13756.75,13068.91
+2005,2025-12-25,Headphones,Electronics,West,5,2400.07,10,12000.35,10800.32
+1225,2025-12-25,Study Table,Furniture,West,4,7617.55,15,30470.21,25899.68
+1242,2025-12-25,Study Table,Furniture,North,1,8119.39,0,8119.39,8119.39
+1083,2025-12-26,Smartphone,Electronics,West,8,21741.59,0,173932.73,173932.73
+2135,2025-12-26,Water Bottle,Accessories,North,4,446.72,0,1786.87,1786.87
+1891,2025-12-26,Backpack,Accessories,North,4,1864.93,15,7459.71,6340.75
+1441,2025-12-27,Office Chair,Furniture,East,7,6623.66,5,46365.59,44047.31
+1731,2025-12-27,Water Bottle,Accessories,East,8,445.3,0,3562.41,3562.41
+1750,2025-12-27,Laptop,Electronics,North,8,54622.28,15,436978.23,371431.5
+1789,2025-12-27,Office Chair,Furniture,West,5,6353.09,5,31765.43,30177.16
+2429,2025-12-27,Water Bottle,Accessories,South,5,427.56,15,2137.81,1817.14
+2113,2025-12-28,Formal Shoes,Footwear,West,1,4023.61,10,4023.61,3621.25
+1346,2025-12-28,Formal Shoes,Footwear,South,4,3979.44,0,15917.76,15917.76
+1573,2025-12-29,Office Chair,Furniture,South,1,6460.0,0,6460.0,6460.0
+1142,2025-12-29,Headphones,Electronics,East,1,2483.87,15,2483.87,2111.29
+1428,2025-12-29,Wrist Watch,Accessories,East,7,5389.88,0,37729.19,37729.19
+1505,2025-12-29,Headphones,Electronics,West,4,2576.44,0,10305.78,10305.78
+1396,2025-12-30,Office Chair,Furniture,East,8,6399.92,10,51199.32,46079.39
+2259,2025-12-30,Laptop,Electronics,West,1,53743.24,0,53743.24,53743.24
+1194,2025-12-30,Headphones,Electronics,West,4,2452.69,0,9810.75,9810.75
+1297,2025-12-30,Water Bottle,Accessories,West,2,446.3,0,892.59,892.59
+2441,2025-12-30,Backpack,Accessories,East,2,1832.1,10,3664.19,3297.77
+1386,2025-12-31,Bluetooth Speaker,Electronics,North,1,3649.56,15,3649.56,3102.13
+1339,2025-12-31,Backpack,Accessories,South,1,1863.21,0,1863.21,1863.21
+2454,2025-12-31,Backpack,Accessories,North,2,1761.34,0,3522.69,3522.69
+2011,2025-12-31,Wrist Watch,Accessories,West,4,5256.6,0,21026.42,21026.42
